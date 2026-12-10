@@ -56,7 +56,7 @@
 	Alias file: {file}	エイリアスファイル: {file}
 	Align	位置合わせ
 	Align Text	文字の位置合わせ
-	Aligned	整列済み
+	Aligned	平行寸法
 	All Annotation Objects	すべての注釈オブジェクト
 	All Scales	すべてのスケール
 	All Used Layers	使用中のすべてのレイヤー
@@ -67,8 +67,8 @@
 	Angular	角度寸法
 	Annotation scale	注釈スケール
 	Annotation Visibility	注釈の表示
-	Annotative Object Scale	注釈オブジェクトのスケール
-	Annotative Update	注釈の更新
+	Annotative Object Scale	異尺度対応オブジェクトのスケール
+	Annotative Update	異尺度対応の更新
 	Apparent Intersection	見かけ上の交点
 	Append to current selection set	現在の選択セットに追加
 	Apply to Layout	レイアウトに適用
@@ -76,7 +76,7 @@
 	Arc Length	弧の長さ
 	Architectural	建築
 	Arrange Panel	パネルの配置
-	Array	配列
+	Array	配列複写
 	Arrow size	矢印のサイズ
 	Associate	関連付け
 	Astronomical Units	天文単位
@@ -150,7 +150,7 @@
 	Check for Updates…	アップデートを確認…
 	Choose the command the alias starts.	エイリアスで起動するコマンドを選択してください。
 	Circle	円
-	Circumference	周囲長
+	Circumference	円周
 	Clear Command History	コマンド履歴をクリア
 	Clear History	履歴をクリア
 	Clear Recent Files	最近使ったファイルをクリア
@@ -195,7 +195,7 @@
 	Copy Layout	レイアウトをコピー
 	Copy Nested Objects	ネストされたオブジェクトをコピー
 	Copy Selection	選択範囲をコピー
-	Copy with Base Point	基準点とともにコピー
+	Copy with Base Point	基点を指定してコピー
 	Could not check for updates.	アップデートを確認できませんでした。
 	Count	個数
 	Count List	個数リスト
@@ -343,7 +343,7 @@ menu	Draw	描画
 	Enter number of items	要素の数を入力
 	Enter number of items along path	パスに沿った要素の数を入力
 	Enter number of sides	辺の数を入力
-	Enter number of turns	回転数を入力
+	Enter number of turns	巻き数を入力
 	Enter percentage length	パーセンテージの長さを入力
 	Enter rectangle length	長方形の長さを入力
 	Enter rectangle width	長方形の幅を入力
@@ -366,8 +366,8 @@ menu	Draw	描画
 	Export to PDF...	PDFにエクスポート...
 	Export...	エクスポート...
 	Express Tools	Express Tools
-	Extend	拡張
-	Extension	拡張
+	Extend	延長
+	Extension	延長
 	Extents	範囲
 	External Reference	外部参照
 	External References	外部参照
@@ -384,7 +384,7 @@ menu	Draw	描画
 	Fit Points	フィットポイント
 	Fit to paper	用紙に合わせる
 	Fix	固定
-	Flatten Objects	オブジェクトを平坦化
+	Flatten Objects	オブジェクトを平面化
 	Fractional	分数
 	Freehand	フリーハンド
 	Freeze	フリーズ
@@ -402,7 +402,7 @@ menu	Draw	描画
 	Get Variable	変数取得
 	Get View	ビューを取得
 	Gigameters	ギガメートル
-	Global width	グローバル幅
+	Global width	全体の幅
 	Grab bag	その他
 	Gradient...	グラデーション...
 	Grads	グラード
@@ -479,8 +479,8 @@ menu	Draw	描画
 	Isometric Drafting	アイソメトリック製図
 	Isometric Plane	アイソメトリック平面
 	Isometric snap	アイソメトリック・スナップ
-	Jogged	ジョグ
-	Jogged Linear	折れ線付き長さ寸法
+	Jogged	折り曲げ
+	Jogged Linear	折り曲げ長さ寸法
 	Join	結合
 	Join the ArtCraft Discord…	ArtCraft Discordに参加…
 	Join us on Discord	Discordで参加
@@ -689,7 +689,7 @@ menu	Modify	修正
 	Paste as Block	ブロックとして貼り付け
 	Paste to Command Line	コマンドラインに貼り付け
 	Paste to Original Coordinates	元の座標に貼り付け
-	Path Array	パス配列
+	Path Array	パス配列複写
 	Perpendicular	垂直
 	Pickbox size	ピックボックスのサイズ
 	Plot	プロット
@@ -716,7 +716,7 @@ menu	Modify	修正
 	Point Style...	ポイントスタイル...
 	Polar (distance < angle)	極座標 (距離 < 角度)
 	Polar angle measurement	極座標角度測定
-	Polar Array	極座標配列
+	Polar Array	極座標配列複写
 	Polar distance	極座標距離
 	Polar Tracking	極座標トラッキング
 	Polar Tracking (F10)	極座標トラッキング (F10)
@@ -769,7 +769,7 @@ menu	Modify	修正
 	Recent Commands	最近のコマンド
 	Recent Input	最近の入力
 	Recover...	復元...
-	Rectangular Array	長方形配列
+	Rectangular Array	長方形配列複写
 	Rectangular snap	長方形スナップ
 	Red	赤
 	Redo (⇧⌘Z)	やり直し (⇧⌘Z)
@@ -887,7 +887,7 @@ menu	Modify	修正
 	Select objects	オブジェクトを選択
 	Select objects (crossing window first corner)	オブジェクトを選択（交差選択ウィンドウの最初の角）
 	Select objects first, then choose a command	オブジェクトを選択してから、コマンドを選択してください
-	Select objects to array.	配列にするオブジェクトを選択。
+	Select objects to array.	配列複写するオブジェクトを選択。
 	Select objects to stretch by crossing-window or crossing-polygon...	交差選択ウィンドウまたは交差ポリゴンで、引き伸ばすオブジェクトを選択...
 	Select objects:	オブジェクトを選択:
 	Select one polyline (Multiple is available through the JSON form).	ポリラインを1つ選択（JSONフォームから複数選択も可能です）。
@@ -925,7 +925,7 @@ menu	Modify	修正
 	Show All Constraint Bars	すべての拘束バーを表示
 	Show All Dynamic Dimensions	すべての動的寸法を表示
 	Show and hide the tools of this category	このカテゴリのツールを表示または非表示にする
-	Show Annotative Objects	注釈オブジェクトを表示
+	Show Annotative Objects	異尺度対応オブジェクトを表示
 	Show command prompting near the crosshairs	十字カーソルの近くにコマンドプロンプトを表示
 	Show in Tool Sets	ツールセットに表示
 	Show Layer List	レイヤーリストを表示
@@ -1254,8 +1254,8 @@ menu	View	表示
 	Click the ruler to add a tab stop, right-click to remove one	ルーラーをクリックしてタブストップを追加し、右クリックで削除します
 	Click to set new origin	クリックして新しい原点を設定
 	Close Block Editor	ブロックエディタを閉じる
-	Collect	収集
-	Collect Multileaders	マルチリーダーを収集
+	Collect	集約
+	Collect Multileaders	マルチリーダーを集約
 	Color 1	カラー 1
 	Color 2	カラー 2
 	contains authoring elements. Open in Block Editor?	作成要素が含まれています。ブロックエディタで開きますか？
