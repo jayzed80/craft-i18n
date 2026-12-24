@@ -676,794 +676,149 @@
 # Added 2026-12-24: rows DeckCraft shows that the sk catalog has and this one lacked. AI-translated
 # (Claude Code, Opus 5.5) from the plain meaning of the English, using this locale's own catalogs as the
 # term list; not reviewed by a native speaker. Listed as Drafts in drafts/es/deckcraft.tsv.
-	  Format:	  Formato:
 	 (notes)	 (notas)
-	(missing)	(falta)
 	+ New Slide	+ Nueva diapositiva
-	1 picture	1 imagen
-	1 picture with title	1 imagen con título
 	1 slide per page	1 diapositiva por página
-	1.5 lines	1,5 líneas
-	100% Stacked Bar	Barra apilada 100%
-	100% Stacked Column	Columna apilada 100%
-	2 pictures	2 imágenes
-	2 pictures with title	2 imágenes con título
 	2 slides per page	2 diapositivas por página
 	3 slides per page	3 diapositivas por página
-	4 pictures	4 imágenes
-	4 pictures with title	4 imágenes con título
-	4 Point Star	Estrella de 4 puntas
 	4 slides per page	4 diapositivas por página
-	5 Point Star	Estrella de 5 puntas
-	6 Point Star	Estrella de 6 puntas
 	6 slides per page	6 diapositivas por página
-	8 Point Star	Estrella de 8 puntas
 	9 slides per page	9 diapositivas por página
-	[No Sound]	[Sin sonido]
-	[Stop Previous Sound]	[Detener sonido anterior]
-	a dictionaries folder	una carpeta de diccionarios
-	A fixed copy that keeps its layout on any device	Una copia fija que mantiene su diseño en cualquier dispositivo
-	Accent 1	Acento 1
-	Accent 2	Acento 2
-	Accent 3	Acento 3
-	Accent 4	Acento 4
-	Accent 5	Acento 5
-	Accent 6	Acento 6
-	Accept All ({n})	Aceptar todo ({n})
-	Across	A lo ancho
-	Action Button: {kind}	Botón de acción: {kind}
-	Action on click	Acción al hacer clic
-	Action on mouse over	Acción al pasar el mouse
-	Add a category	Agregar una categoría
-	Add a picture or a text box first	Agregue primero una imagen o un cuadro de texto
-	Add a tag	Agregar una etiqueta
-	Add a title	Agregar un título
-	Add an author	Agregar un autor
-	Add Assistant	Agregar asistente
-	Add comments	Agregar comentarios
-	Add Horizontal Guide	Agregar guía horizontal
-	Add Shape Above	Agregar forma encima
-	Add Shape After	Agregar forma detrás
-	Add Shape Before	Agregar forma delante
-	Add Shape Below	Agregar forma debajo
-	Add to Quick Access Toolbar	Agregar a la barra de herramientas de acceso rápido
-	Add Vertical Guide	Agregar guía vertical
-	After Previous	Después de la anterior
-	After text	Después del texto
-	Airplane	Avión
-	Align Bottom	Alinear abajo
-	Align Center	Alinear al centro
-	Align Middle	Alinear en el medio
-	Align Selected Objects	Alinear objetos seleccionados
-	Align text to the bottom of the cell	Alinear el texto en la parte inferior de la celda
-	Align text to the center of the cell	Alinear el texto en el centro de la celda
-	Align text to the top of the cell	Alinear el texto en la parte superior de la celda
-	Align to Slide	Alinear con la diapositiva
-	Align Top	Alinear arriba
-	All Borders	Todos los bordes
-	All slides	Todas las diapositivas
-	Animated GIF (.gif)	GIF animado (.gif)
 	Animation Painter	Copiar animación
 	Animation Pane	Panel de animación
-	Appear	Aparecer
-	Arcs	Arcos
-	Arrow at end	Flecha al final
-	Arrow at start	Flecha al inicio
-	Arrows at both ends	Flechas en ambos extremos
-	Art deco	Art déco
-	As One Object	Como un objeto
-	At	En
 	Back 0.25 seconds	Retroceder 0,25 segundos
-	Back or Previous	Atrás o anterior
-	Balanced	Equilibrado
-	Basic Cycle	Ciclo básico
-	Basic List	Lista básica
-	Basic Process	Proceso básico
-	Bean	Frijol
-	Before text	Antes del texto
 	Begin arrow	Flecha inicial
 	Begin size	Tamaño inicial
-	Beginning	Principio
-	Bevel	Bisel
-	Black Pen	Pluma negra
-	Blinds	Persianas
-	Blue Pen	Pluma azul
-	Body	Cuerpo
-	Body font	Fuente del cuerpo
-	Body sample  {font}	Muestra de cuerpo  {font}
-	Bold Flash	Destello en negrita
 	Bottom bevel	Bisel inferior
-	Bottom Border	Borde inferior
 	Bottom left	Abajo a la izquierda
 	Bottom right	Abajo a la derecha
-	Bounce	Rebote
-	Bounce Left	Rebote a la izquierda
-	Bounce Right	Rebote a la derecha
-	Box	Cuadro
-	Box and Whisker	Cajas y bigotes
-	Brick Scene	Escena de ladrillos
 	Briefing	Informe
-	Bright room	Habitación luminosa
-	Brightness {pct}	Brillo {pct}
-	Brightness {pct}%	Brillo {pct}%
-	Browse for Themes needs the desktop app for now	Buscar temas requiere por ahora la aplicación de escritorio
-	Browsed at a kiosk (full screen)	Examinada en un quiosco (pantalla completa)
-	Browsed by an individual (window)	Examinada por una persona (ventana)
-	Bubble	Burbuja
-	Bulleted	Con viñetas
-	By	Por
-	By Paragraph	Por párrafo
-	Cameo	Camafeo
-	Camera	Cámara
 	Cap type	Tipo de remate
-	Capitalize Each Word	Poner En Mayúscula Cada Palabra
-	Cartoon	Caricatura
-	Center Tab	Tabulación central
 	Check Accessibility	Comprobar accesibilidad
-	Check for Issues	Comprobar si hay problemas
 	Checking for updates…	Buscando actualizaciones…
-	Chilly	Frío
-	Chime	Campanilla
-	Choose a body font.	Elija una fuente de cuerpo.
-	Choose a Diagram Graphic	Elegir un gráfico de diagrama
-	Choose a font	Elija una fuente
-	Choose a heading font.	Elija una fuente de encabezado.
-	Choose where to save	Elija dónde guardar
-	Clear the tab at {pos}	Borrar la tabulación en {pos}
-	Click	Clic
-	Click icon to add chart	Haga clic en el ícono para agregar un gráfico
-	Click icon to add media	Haga clic en el ícono para agregar multimedia
-	Click icon to add picture	Haga clic en el ícono para agregar una imagen
-	Click icon to add SmartArt graphic	Haga clic en el ícono para agregar un gráfico SmartArt
-	Click icon to add table	Haga clic en el ícono para agregar una tabla
-	Click the slide to zoom in. Esc cancels.	Haga clic en la diapositiva para acercar. Esc cancela.
-	Click to add first slide	Haga clic para agregar la primera diapositiva
-	Click to add subtitle	Haga clic para agregar subtítulo
-	Click to add title	Haga clic para agregar título
-	Clock	Reloj
-	Clockwise	En el sentido de las agujas del reloj
-	Clustered Bar	Barra agrupada
-	Clustered Column	Columna agrupada
-	Color Pulse	Pulso de color
-	Colorful	Colorido
-	Colorful Range - Accent Colors 2 to 3	Gama colorida - Colores de acento 2 a 3
-	Colorful Range - Accent Colors 3 to 4	Gama colorida - Colores de acento 3 a 4
-	Colorful Range - Accent Colors 4 to 5	Gama colorida - Colores de acento 4 a 5
-	Colorful Range - Accent Colors 5 to 6	Gama colorida - Colores de acento 5 a 6
-	Comb	Peine
-	Combo	Combinado
-	Compare needs the desktop app for now	Comparar requiere por ahora la aplicación de escritorio
-	Compared with {name}	Comparado con {name}
-	Complementary Color	Color complementario
 	Compose Text	Redactar texto
 	Compound type	Tipo compuesto
-	Content	Contenido
-	Contract	Contraer
-	Contrast {pct}	Contraste {pct}
-	Contrast {pct}%	Contraste {pct}%
-	Contrasting	Contrastante
-	Convert to Diagram	Convertir a diagrama
-	Convex	Convexo
-	Conveyor	Cinta transportadora
-	Cool slant	Inclinación fría
-	Copied the path	Se copió la ruta
-	Coral Reef	Arrecife de coral
-	Corner Point	Punto de esquina
-	Couldn't save AutoRecover information: {error}	No se pudo guardar la información de Autorrecuperación: {error}
-	Counterclockwise	En sentido contrario a las agujas del reloj
-	Cover	Cubrir
-	Create PDF	Crear PDF
-	Create PDF Document	Crear documento PDF
-	Crescent Moon	Luna creciente
-	Crop 10% each side	Recortar 10% de cada lado
-	Crop 20% each side	Recortar 20% de cada lado
-	Crush	Aplastar
-	Cube	Cubo
-	Curtains	Cortinas
-	Curved Segment	Segmento curvo
-	Curved Square	Cuadrado curvo
-	Custom Path	Ruta personalizada
-	Custom Range	Intervalo personalizado
 	Custom Show	Presentación personalizada
-	Custom Show…	Presentación personalizada…
-	Custom width	Ancho personalizado
 	Dark downward diagonal	Diagonal descendente oscura
 	Dark horizontal	Horizontal oscura
 	Dark upward diagonal	Diagonal ascendente oscura
 	Dark vertical	Vertical oscura
 dash style	Dash	Guion
-	Dash Dot	Guion punto
 	Dashed downward diagonal	Diagonal descendente discontinua
 	Dashed horizontal	Horizontal discontinua
 	Dashed upward diagonal	Diagonal ascendente discontinua
 	Dashed vertical	Vertical discontinua
-	Dashes	Guiones
-	Decaying Wave	Onda decreciente
-	Decimal	Decimal
-	Decimal Tab	Tabulación decimal
-	DeckCraft can't export “{format}”	DeckCraft no puede exportar “{format}”
-	DeckCraft Presentation (*.deckcraft)	Presentación de DeckCraft (*.deckcraft)
-	DeckCraft's own format: everything is kept	Formato propio de DeckCraft: se conserva todo
-	Decorative Text	Texto decorativo
-	Decorative Text style {n}	Estilo de texto decorativo {n}
 	Delete Surrounding Text	Eliminar texto circundante
 	Design Ideas	Ideas de diseño
 	Diagonal brick	Ladrillo diagonal
 	Diagonal cross	Cruz diagonal
-	Diagonal Down Border	Borde diagonal descendente
-	Diagonal Down Right	Diagonal hacia abajo a la derecha
-	Diagonal Up Border	Borde diagonal ascendente
-	Diagonal Up Right	Diagonal hacia arriba a la derecha
-	Diagram	Diagrama
-	Diagram Design	Diseño de diagrama
-	Diagram items	Elementos del diagrama
-	Diagram Styles	Estilos de diagrama
-	Diagram text	Texto del diagrama
-	Diamonds From Left	Rombos desde la izquierda
-	Dictionary: {name}	Diccionario: {name}
-	Disappear	Desaparecer
-	Dissolve	Disolver
-	Dissolve In	Disolver hacia dentro
-	Dissolve Out	Disolver hacia fuera
 	Distance from ground	Distancia desde el suelo
-	Divot	Hendidura
-	Dk edge	Borde oscuro
-	Do not Autofit	No autoajustar
-	Doors	Puertas
 	Dotted diamond	Rombo punteado
 	Dotted grid	Cuadrícula punteada
-	Double Left	Doble izquierda
-	Double Right	Doble derecha
-	Doughnut	Anillo
-	Download the file	Descargar el archivo
 	Downward diagonal	Diagonal descendente
-	Drape	Drapeado
-	Drum Roll	Redoble de tambor
-	Duration handle {n}	Controlador de duración {n}
-	Dynamic Content	Contenido dinámico
-	E-mail (96 ppi): minimise document size for sharing	Correo electrónico (96 ppp): minimizar el tamaño del documento para compartir
 	Edit Diagram Text	Editar texto del diagrama
-	Edit Header & Footer	Editar encabezado y pie de página
-	Ember	Brasa
-	Emphasis	Énfasis
-	End	Fin
 	End arrow	Flecha final
-	End of slide show	Fin de la presentación con diapositivas
-	End of slide show, click to exit.	Fin de la presentación con diapositivas; haga clic para salir.
 	End size	Tamaño final
-	English (United Kingdom)	Inglés (Reino Unido)
-	English (United States)	Inglés (Estados Unidos)
-	Enter a scheme name.	Escriba un nombre para la combinación.
-	Entrance	Entrada
 	Evening Talk	Charla vespertina
-	Exactly	Exacto
-	Exciting	Llamativo
-	Exported {name}	Se exportó {name}
-	Extra Large (1920 px wide)	Extragrande (1920 px de ancho)
 	Eyedropper: click the slide (Esc cancels)	Cuentagotas: haga clic en la diapositiva (Esc cancela)
-	Fade	Desvanecer
-	Fall Over	Caer
-	Ferris Wheel	Noria
 	Field Notes	Notas de campo
 	Fill & Line	Relleno y línea
-	Fill Color	Color de relleno
-	Filled Radar	Radial relleno
-	First Slide	Primera diapositiva
-@plural	First {n} slide|First {n} slides	Primera diapositiva ({n})|Primeras {n} diapositivas
-	Fit to slide	Ajustar a la diapositiva
-	Float In	Flotar hacia dentro
-	Float Out	Flotar hacia fuera
-	Flood	Inundar
-	Fly In	Entrar volando
-	Fly Out	Salir volando
-	Fly Through	Atravesar volando
-	Follow the layout	Seguir el diseño
-	Football	Balón
-	Foreground	Primer plano
 	Format Painter	Copiar formato
 	Format Shape	Formato de forma
 	Forward 0.25 seconds	Avanzar 0,25 segundos
-	Forward or Next	Adelante o siguiente
-	Fracture	Fractura
-	Fragment	Fragmentar
-	Freezing	Helado
-	French (France)	Francés (Francia)
-	From Bottom	Desde abajo
-	From bottom left	Desde abajo a la izquierda
-	From bottom right	Desde abajo a la derecha
-	From Bottom-Left	Desde abajo a la izquierda
-	From center	Desde el centro
-	From Left	Desde la izquierda
-	From Right	Desde la derecha
-	From Top	Desde arriba
-	From top left	Desde arriba a la izquierda
-	From top right	Desde arriba a la derecha
-	Full Page Slides	Diapositivas de página completa
-	Funnel	Embudo
-	Gallery	Galería
-	Glitter	Destellos
 	Go to slide	Ir a la diapositiva
-	Go to slide {n}	Ir a la diapositiva {n}
 	Grab bag	Surtido
-	Gradient fill	Relleno degradado
-	Gradient Range - Accent 1	Gama de degradado - Acento 1
-	Gradient Range - Accent 2	Gama de degradado - Acento 2
-	Gradient Range - Accent 3	Gama de degradado - Acento 3
-	Gradient Range - Accent 4	Gama de degradado - Acento 4
-	Gradient Range - Accent 5	Gama de degradado - Acento 5
-	Gradient Range - Accent 6	Gama de degradado - Acento 6
-	Gradient stop {n}	Punto de degradado {n}
-	Grid and Guides	Cuadrícula y guías
-	Grow & Turn	Aumentar y girar
-	Grow/Shrink	Aumentar/Reducir
-	Half	Mitad
-	Handouts (1 slide per page)	Documentos (1 diapositiva por página)
-	Handouts (2 slides per page)	Documentos (2 diapositivas por página)
-	Handouts (3 slides per page)	Documentos (3 diapositivas por página)
-	Handouts (4 slides per page)	Documentos (4 diapositivas por página)
-	Handouts (6 slides per page)	Documentos (6 diapositivas por página)
-	Handouts (9 slides per page)	Documentos (9 diapositivas por página)
-	Harbor	Puerto
-	Hard edge	Borde duro
-	Harsh	Intenso
 	Has animation or transition	Tiene animación o transición
-	HD (330 ppi): good quality for high-definition displays	HD (330 ppp): buena calidad para pantallas de alta definición
-	Heading font	Fuente de encabezado
-	Heading sample  {font}	Muestra de encabezado  {font}
-	Heartbeat	Latido
-	Height (in):	Alto (pulg):
-	Hexagons From Top	Hexágonos desde arriba
-	Hidden slides	Diapositivas ocultas
-	Hierarchy	Jerarquía
-	Highlighter	Marcador de resaltado
-	Honeycomb	Panal
 	Horizontal brick	Ladrillo horizontal
-	Horizontal Figure 8	Ocho horizontal
-	Hyperlink to:	Hipervínculo a:
-	In	Hacia dentro
 	in	pulg
-	Information	Información
 	Ink to Math	Entrada de lápiz a matemáticas
 	Ink to Text	Entrada de lápiz a texto
-	Inner	Interior
 	Insert Picture in Diagram	Insertar imagen en diagrama
 	Insert Picture in Diagram…	Insertar imagen en diagrama…
-	Insert slides from {name} after the current slide:	Insertar diapositivas de {name} después de la diapositiva actual:
-@plural	Inserted {n} slide|Inserted {n} slides	Se insertó {n} diapositiva|Se insertaron {n} diapositivas
-	Inset	Hundido
-	Inside Borders	Bordes interiores
-	Inside Horizontal Border	Borde horizontal interior
-	Inside Vertical Border	Borde vertical interior
-	Inspect Presentation	Inspeccionar presentación
-	Intense Effect	Efecto intenso
-	Isometric bottom down	Isométrica inferior hacia abajo
-	Isometric bottom up	Isométrica inferior hacia arriba
-	Isometric left down	Isométrica izquierda hacia abajo
-	Isometric left up	Isométrica izquierda hacia arriba
-	Isometric right down	Isométrica derecha hacia abajo
-	Isometric right up	Isométrica derecha hacia arriba
-	Isometric top down	Isométrica superior hacia abajo
-	Isometric top up	Isométrica superior hacia arriba
 	Join type	Tipo de unión
-	JPEG image (current slide)	Imagen JPEG (diapositiva actual)
 	JPEG images (all slides)	Imágenes JPEG (todas las diapositivas)
-	JPEG Picture (*.jpg)	Imagen JPEG (*.jpg)
-	Keep mouse cursor visible	Mantener visible el cursor del mouse
-	Keep Source Formatting	Mantener formato de origen
-	Keep Text Only	Mantener solo texto
-	Landscape Orientation	Orientación horizontal
-	Large (1280 px wide)	Grande (1280 px de ancho)
 	Large checkerboard	Tablero de damas grande
 	Large confetti	Confeti grande
 	Large grid	Cuadrícula grande
-	Laser	Láser
-	Last Slide	Última diapositiva
-	Last Slide Viewed	Última diapositiva vista
-	Layouts	Diseños
-	Left Border	Borde izquierdo
-	Left Tab	Tabulación izquierda
-	Legacy wireframe	Estructura alámbrica heredada
 	Lesson	Lección
 	Light downward diagonal	Diagonal descendente clara
 	Light horizontal	Horizontal clara
 	Light upward diagonal	Diagonal ascendente clara
 	Light vertical	Vertical clara
-	Line Color	Color de línea
-	Line with Markers	Línea con marcadores
-	Link…	Vínculo…
-	Long Dash	Guion largo
-	Long Dash Dot	Guion largo punto
-	Loop de Loop	Rizo
-	Loop Until Next Sound	Repetir hasta el próximo sonido
-	Loops	Bucles
-	Loose	Amplio
-	Manage Presentation	Administrar presentación
-	Map	Mapa
-	Mark all text in the presentation as:	Marcar todo el texto de la presentación como:
-	Mark selected text as:	Marcar el texto seleccionado como:
 	Masters	Patrones
-	Match {n} of {total} on slide {slide} (notes).	Coincidencia {n} de {total} en la diapositiva {slide} (notas).
-	Match {n} of {total} on slide {slide}.	Coincidencia {n} de {total} en la diapositiva {slide}.
-	Meadow	Pradera
 	Measurement units	Unidades de medida
-	Media	Multimedia
 	Media control	Control multimedia
-	Medium (960 px wide)	Mediano (960 px de ancho)
 	Metal	Metal
-	Mirror type	Tipo de reflejo
 	Missing alternative text	Falta texto alternativo
 	Missing slide title	Falta el título de la diapositiva
-	Morning	Mañana
-	Morph	Transformar
-	Motion Paths	Rutas de movimiento
-	Mouse Click	Clic del mouse
-	Mouse Over	Pasar el mouse
-	Multiple	Múltiple
-	Mute	Silenciar
-	Narrow	Estrecho
 	Narrow horizontal	Horizontal estrecha
 	Narrow vertical	Vertical estrecha
-	Neutron	Neutrón
-	New Presentation	Nueva presentación
-	New Window needs a slide	Nueva ventana requiere una diapositiva
-	New Window needs an open presentation	Nueva ventana requiere una presentación abierta
-	Next Slide	Diapositiva siguiente
-	Next ▶	Siguiente ▶
-	No Border	Sin borde
-	No Fill	Sin relleno
-	No fill	Sin relleno
-	No glow	Sin iluminado
-	No line	Sin línea
-	No Outline	Sin contorno
-	No recent presentations match “{query}”.	Ninguna presentación reciente coincide con “{query}”.
 	No Recolor	Sin volver a colorear
-	No Reflection	Sin reflejo
-	No Shadow	Sin sombra
-	No slides.	No hay diapositivas.
-	No Soft Edges	Sin bordes suaves
-	No soft edges	Sin bordes suaves
-	No synonyms for "{word}".	No hay sinónimos para "{word}".
-	No themes or templates match “{query}”.	Ningún tema ni plantilla coincide con “{query}”.
-	No Transform	Sin transformación
-	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	No hay ningún diccionario de {lang} instalado, por lo que solo se detectan errores ortográficos comunes. Coloque un par .aff/.dic de Hunspell en {folder}.
-	Nocturne	Nocturno
-	Notes Pages	Páginas de notas
 	nothing to print: no presentation is open	nada para imprimir: no hay ninguna presentación abierta
-	Numbered	Numerada
-	Object Color	Color del objeto
-	Objects	Objetos
-	Oblique bottom left	Oblicua inferior izquierda
-	Oblique bottom right	Oblicua inferior derecha
-	Oblique top left	Oblicua superior izquierda
-	Oblique top right	Oblicua superior derecha
-	Offset bottom	Desplazamiento inferior
-	Offset left	Desplazamiento izquierdo
-	Offset right	Desplazamiento derecho
-	Offset top	Desplazamiento superior
-	Offset X	Desplazamiento X
-	Offset Y	Desplazamiento Y
-	On Click	Al hacer clic
 	open a presentation first	abra primero una presentación
 	Open Arrow	Flecha abierta
 	open the presentation to compare first	abra primero la presentación que desea comparar
-	Opened the presentation as a PDF to print	Se abrió la presentación como PDF para imprimir
-	Opening {name}…	Abriendo {name}…
-	Opens in PowerPoint and other presentation apps	Se abre en PowerPoint y otras aplicaciones de presentaciones
-	Orbit	Órbita
-	Origami	Origami
-	Orthographic front	Ortográfica frontal
-	Out	Hacia fuera
-	Outer	Exterior
-	Outline (*.txt)	Esquema (*.txt)
-	Outline (.txt)	Esquema (.txt)
-	Outline/RTF (*.rtf)	Esquema/RTF (*.rtf)
-	Outline/RTF (.rtf)	Esquema/RTF (.rtf)
 	Outlined diamond	Rombo con contorno
-	Outside Borders	Bordes exteriores
-	Oval ends	Extremos ovalados
-	Page Curl	Curvatura de página
-	Page Number	Número de página
-	Pan	Panorámica
 	Pane	Panel
-	Parallelogram	Paralelogramo
-	Particles Out	Partículas hacia fuera
-	Pass pictures to insert.photoAlbum	Pase imágenes a insert.photoAlbum
-	Pattern fill	Relleno de trama
-	PDF (*.pdf)	PDF (*.pdf)
-	PDF document (.pdf)	Documento PDF (.pdf)
-	Peanut	Maní
-	Peek In	Asomar hacia dentro
-	Peek Out	Asomar hacia fuera
-	Peel Off	Despegar
-	Pen Color	Color de pluma
-	Pen Style	Estilo de pluma
-	Pen Weight	Grosor de pluma
-	Perspective above	Perspectiva superior
-	Perspective above left facing	Perspectiva superior orientada a la izquierda
-	Perspective above right facing	Perspectiva superior orientada a la derecha
-	Perspective below	Perspectiva inferior
-	Perspective contrasting left facing	Perspectiva contrastante orientada a la izquierda
-	Perspective contrasting right facing	Perspectiva contrastante orientada a la derecha
-	Perspective front	Perspectiva frontal
-	Perspective heroic extreme left facing	Perspectiva heroica extrema orientada a la izquierda
-	Perspective heroic extreme right facing	Perspectiva heroica extrema orientada a la derecha
-	Perspective heroic left facing	Perspectiva heroica orientada a la izquierda
-	Perspective heroic right facing	Perspectiva heroica orientada a la derecha
-	Perspective left	Perspectiva izquierda
-	Perspective relaxed	Perspectiva relajada
-	Perspective relaxed moderately	Perspectiva moderadamente relajada
-	Perspective right	Perspectiva derecha
 	picking a Diagram picture needs the desktop app	elegir una imagen de diagrama requiere la aplicación de escritorio
-	Picture (PNG)	Imagen (PNG)
-	Picture or texture fill	Relleno de imagen o textura
 	Pictures are already at or below that resolution	Las imágenes ya tienen esa resolución o una inferior
-	Pie	Circular
 	Pitch	Propuesta
 	Plan\nBuild\nLaunch	Planificar\nCrear\nLanzar
-	Plastic	Plástico
-	Play from Current Slide	Reproducir desde la diapositiva actual
-	Play from Start	Reproducir desde el principio
 	Play or pause media	Reproducir o pausar multimedia
-	Play the shape's media	Reproducir el contenido multimedia de la forma
-	Play this slide's transition	Reproducir la transición de esta diapositiva
-	Plus	Más
-	PNG images (all slides)	Imágenes PNG (todas las diapositivas)
-	PNG images (current slide)	Imágenes PNG (diapositiva actual)
-	PNG Picture (*.png)	Imagen PNG (*.png)
-	Polished	Pulido
-	Portrait Orientation	Orientación vertical
-	Powder	Polvo
-	PowerPoint Presentation (*.pptx)	Presentación de PowerPoint (*.pptx)
-	PowerPoint Presentation (.pptx)	Presentación de PowerPoint (.pptx)
 	Present	Presentar
 	Presentation Views	Vistas de presentación
-	Presented by a speaker (full screen)	Realizada por un orador (pantalla completa)
-	Presenter View — DeckCraft	Vista del moderador — DeckCraft
-	Prestige	Prestigio
-	Previewing animations	Mostrando vista previa de animaciones
-	Previous Slide	Diapositiva anterior
-	Print (220 ppi): excellent quality on most printers and screens	Impresión (220 ppp): calidad excelente en la mayoría de impresoras y pantallas
-	Print All Slides	Imprimir todas las diapositivas
-	Print Current Slide	Imprimir diapositiva actual
 	pt	pto
-	Pulse	Pulso
-	Push	Empujar
 	Quarterly	Trimestral
-	Radar	Radial
-	Random Bars	Barras aleatorias
-	Reading the file: {seconds} s	Leyendo el archivo: {seconds} s
-	Red Pen	Pluma roja
-	Reject All ({n})	Rechazar todo ({n})
-	Relaxed inset	Hundido relajado
-	Remove Less (tighter)	Quitar menos (más ajustado)
-	Remove More (looser)	Quitar más (más holgado)
 	Remove Section && Slides	Quitar sección y diapositivas
-@plural	Replaced {n} occurrence.|Replaced {n} occurrences.	Se reemplazó {n} coincidencia.|Se reemplazaron {n} coincidencias.
-	Replaced “{font}” with “{replacement}”.	Se reemplazó “{font}” por “{replacement}”.
-	Reset Crop	Restablecer recorte
-	Resize shape to fit text	Ajustar tamaño de la forma al texto
-	Return	Volver
-	Return to the audience window to resume the connection.	Vuelva a la ventana del público para reanudar la conexión.
 	Reuse Slides (Keep Source Formatting)…	Volver a utilizar diapositivas (mantener formato de origen)…
-	Reveal	Revelar
 	Revisions	Revisiones
-	Riblet	Ribete
-	Right Border	Borde derecho
-	Right Tab	Tabulación derecha
-	Right Triangle	Triángulo rectángulo
-	Ripple	Onda
-	Rise Up	Elevar
-	Rotate all text 270°	Girar todo el texto 270°
-	Rotate all text 90°	Girar todo el texto 90°
 	Rotation {rot}°, brightness {brightness}, contrast {contrast}	Rotación {rot}°, brillo {brightness}, contraste {contrast}
-	Round Dot	Punto redondo
-	Rounded	Redondeado
-	Run program:	Ejecutar programa:
-	S Curve 1	Curva S 1
-	S Curve 2	Curva S 2
-	Sample deck: Northern Lights	Presentación de ejemplo: Auroras boreales
-	Saturation {pct}	Saturación {pct}
-	Saturation {pct}%	Saturación {pct}%
-	Save to the page	Guardar en la página
-	Scale Height	Escalar alto
-	Scale Width	Escalar ancho
-	Scale X	Escala X
-	Scale Y	Escala Y
-	Scatter	Dispersión
-	Seconds per slide: enter {min} to {max}	Segundos por diapositiva: escriba de {min} a {max}
-	Section Zoom	Zoom de sección
-	Select a Diagram graphic to edit its text.	Seleccione un gráfico de diagrama para editar su texto.
 	Select a picture to rotate it or change brightness and contrast	Seleccione una imagen para girarla o cambiar el brillo y el contraste
-	Selected text	Texto seleccionado
 	Selection Pane	Panel de selección
-	Sentence case.	Tipo oración.
 	Set Transparent Color: click the colour in the picture (Esc cancels)	Definir color transparente: haga clic en el color de la imagen (Esc cancela)
-	Show Slide	Mostrar diapositiva
-	Shred	Triturar
-	Shrink & Turn	Reducir y girar
-	Shrink text on overflow	Reducir el texto al desbordarse
-	Simple Fill	Relleno simple
-	Simple, white	Simple, blanco
-	Sine Wave	Onda sinusoidal
-	Single Left	Sencilla izquierda
-	Single Right	Sencilla derecha
-	Sink Down	Hundir
 	Size & Properties	Tamaño y propiedades
 	size (pt)	tamaño (pto)
-	Slate	Pizarra
 	Slide	Diapositiva
-	Slide background fill	Relleno del fondo de la diapositiva
-	Slide Image	Imagen de diapositiva
 	Slide inserted after {slide}	Diapositiva insertada después de {slide}
 	Slide show	Presentación con diapositivas
-	Slide text	Texto de la diapositiva
-	Slide timings recorded.	Intervalos de diapositivas grabados.
-	Slide title	Título de la diapositiva
-	Slide Zoom	Zoom de diapositiva
 	Slide {number}	Diapositiva {number}
-	Slide {n}	Diapositiva {n}
 	Slide {n} of {N}	Diapositiva {n} de {N}
-	Slide {n}: {issue}	Diapositiva {n}: {issue}
-	Slide {n}: {issue} — {name}	Diapositiva {n}: {issue} — {name}
-	Slide {n}: “{word}”	Diapositiva {n}: “{word}”
-	Slide {slide}   Total {total}	Diapositiva {slide}   Total {total}
 	Slide {slide} changed	Diapositiva {slide} modificada
 	Slide {slide} deleted	Diapositiva {slide} eliminada
 	Slide {slide} of {count}	Diapositiva {slide} de {count}
-	Slides Per\nPage: {n}	Diapositivas por\npágina: {n}
-	Slides: choose a range from 1 to {n}	Diapositivas: elija un intervalo de 1 a {n}
-	Slide…	Diapositiva…
-	Slope	Pendiente
-	Small (640 px wide)	Pequeño (640 px de ancho)
 	Small checkerboard	Tablero de damas pequeño
 	Small confetti	Confeti pequeño
 	Small grid	Cuadrícula pequeña
-	Smooth Point	Punto suave
-	Smoothly	Suavemente
-	Soft edge	Borde suave
-	Soft round	Redondeo suave
-	Softmetal	Metal suave
-	Solid	Sólido
 	Solid diamond	Rombo sólido
-	Solid fill	Relleno sólido
-	Solid line	Línea sólida
-	Sound	Sonido
-	Source on GitHub	Código fuente en GitHub
-	Spacing after	Espaciado posterior
-	Spacing before	Espaciado anterior
-	Specify the company	Especifique la compañía
-	Specify the subject	Especifique el asunto
-	Spin	Girar
-	Spinner	Rueda giratoria
-	Spiral Left	Espiral a la izquierda
-	Spiral Right	Espiral a la derecha
-	Spring	Resorte
-	Square Dot	Punto cuadrado
-	Stacked Area	Área apilada
-	Stacked Bar	Barra apilada
-	Stacked Column	Columna apilada
-	Stacked Line	Línea apilada
-	Stairs Down	Escalones descendentes
-	Standard (4:3)	Estándar (4:3)
-	Start After Previous	Iniciar después de la anterior
-	Start from Beginning	Iniciar desde el principio
-	Start On Click	Iniciar al hacer clic
-	Start With Previous	Iniciar con la anterior
-	Stealth end	Extremo en punta
-	Still opening {name}	Todavía se está abriendo {name}
-	Stock	Cotizaciones
-	Stopped opening {name}	Se detuvo la apertura de {name}
-	Straight Point	Punto recto
-	Straight Segment	Segmento recto
-	Strips	Franjas
-	Style {n}	Estilo {n}
-	Subtle	Sutil
-	Subtle Effect	Efecto sutil
-	Summary Zoom	Zoom de resumen
-	Sunrise	Amanecer
-	Sunset	Atardecer
-	Surface	Superficie
-	Swedish	Sueco
-	Switch	Cambiar
-	Swivel	Pivotar
-	Swoosh	Silbido
-	Teardrop	Lágrima
-	Teeter	Balancear
 	Text boxes have no picture options	Los cuadros de texto no tienen opciones de imagen
 	Text Options	Opciones de texto
 	Text Pane	Panel de texto
-	That file is empty	Ese archivo está vacío
-	The audience window has closed.	La ventana del público se ha cerrado.
-	The audience window is not responding.	La ventana del público no responde.
-	The current slide as a compressed picture	La diapositiva actual como imagen comprimida
-	The current slide as a picture	La diapositiva actual como imagen
-	The Eyedropper takes colours from a slide	El cuentagotas toma colores de una diapositiva
-	The picture list is invalid	La lista de imágenes no es válida
-	The presentation has no sections. Add one with Home › Section.	La presentación no tiene secciones. Agregue una con Inicio › Sección.
-	The slide titles and bullet text as plain text	Los títulos de las diapositivas y el texto con viñetas como texto sin formato
-	The slide titles and bullet text for word processors	Los títulos de las diapositivas y el texto con viñetas para procesadores de texto
-	There are no unsaved changes.	No hay cambios sin guardar.
-	There are no unsaved presentations to recover	No hay presentaciones sin guardar para recuperar
-	Thesaurus	Sinónimos
 	Thick Thin	Grueso fino
 	Thin Thick	Fino grueso
-	This presentation has never been saved.	Esta presentación nunca se ha guardado.
-	This presentation has unsaved changes. Revert goes back to the saved file.	Esta presentación tiene cambios sin guardar. Revertir vuelve al archivo guardado.
-	This slide has no animations	Esta diapositiva no tiene animaciones
 	This slide has no title placeholder.	Esta diapositiva no tiene marcador de posición de título.
-	Three pt	Tres pto
-	Through Black	A través de negro
-	Tick at least one slide to insert	Marque al menos una diapositiva para insertar
-	Tight	Ajustado
-	Timing bar {n}	Barra de intervalo {n}
 	tOGGLE cASE	iNVERTIR mAYÚSCULAS
 	Top bevel	Bisel superior
-	Top Border	Borde superior
 	Top left	Arriba a la izquierda
-	Top Left Corner	Esquina superior izquierda
 	Top right	Arriba a la derecha
-	Translucent powder	Polvo translúcido
-	Trapezoid	Trapecio
-	Turns	Giros
-	Two pt	Dos pto
-	Uncover	Descubrir
 	updates are handled by the browser: reload the page	el navegador gestiona las actualizaciones: vuelva a cargar la página
 	Upward diagonal	Diagonal ascendente
 	URL…	URL…
-	Use Destination Theme	Usar tema de destino
-	Vertical Figure 8	Ocho vertical
-	Vertical In	Vertical hacia dentro
-	Very Loose	Muy amplio
-	Very loose	Muy amplio
-	Very Tight	Muy ajustado
-	Very tight	Muy ajustado
-	Vortex	Vórtice
-	Waiting for the audience window…	Esperando la ventana del público…
-	Warm matte	Mate cálido
-	Waterfall	Cascada
-	Web (150 ppi): good for web pages and projectors	Web (150 ppp): adecuado para páginas web y proyectores
-	Wedge	Cuña
-	Wheel	Rueda
-	White Outline	Contorno blanco
-	Whole presentation	Toda la presentación
-	Whoosh	Zumbido
-	Wide	Ancho
 	Wide downward diagonal	Diagonal descendente ancha
 	Wide upward diagonal	Diagonal ascendente ancha
-	Width (in):	Ancho (pulg):
-	Width: enter {min} to {max} pixels	Ancho: escriba de {min} a {max} píxeles
-	Wind	Viento
-	Wipe	Barrido
-	With Previous	Con la anterior
-	WordArt style {n}	Estilo de WordArt {n}
 	X Rotation	Rotación X
 	Y Rotation	Rotación Y
 	Your name (comments)	Su nombre (comentarios)
 	Z Rotation	Rotación Z
 	Zig zag	Zigzag
-	Zigzag	Zigzag
-	Zoom and Rotate	Zoom y giro
-	Zoom on	Zoom: activado
-	Zoom…	Zoom…
-	{char}  Bullet	{char}  Viñeta
-	{color} hex	{color} hex
-	{kind} (click to change)	{kind} (haga clic para cambiar)
 	{label} color	Color de {label}
 	{language} (not checked)	{language} (no revisado)
-@plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} diapositiva)|{name} ({n} diapositivas)
 	{name} Slide Master	Patrón de diapositivas {name}
-@plural	{n} Column|{n} Columns	{n} columna|{n} columnas
-@plural	{n} contributor|{n} contributors	{n} colaborador|{n} colaboradores
 @plural	{n} presentation|{n} presentations	{n} presentación|{n} presentaciones
 	{n} pt glow	Iluminado de {n} pto
-@plural	{n} Slide|{n} Slides	{n} diapositiva|{n} diapositivas
 	{radius} pt glow	Iluminado de {radius} pto
 	{radius} pt soft edges	Bordes suaves de {radius} pto
 	{title} — Edited	{title} — Editado
-	“{font}” isn't used explicitly.	“{font}” no se usa explícitamente.
 	“{name}”	“{name}”
-	“{name}” is not available yet.	“{name}” aún no está disponible.
 	■ Stop	■ Detener
 	▶ Play All	▶ Reproducir todo
 	▶ Play From	▶ Reproducir desde
-	◀ Previous	◀ Anterior

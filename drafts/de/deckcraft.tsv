@@ -1,88 +1,24 @@
 # Drafts of locales/de/deckcraft.tsv: rows not yet accepted by a Reviewer.
-	  Format:
 	 (notes)
 	1 slide per page
 	2 slides per page
 	3 slides per page
-	4 Point Star
 	4 slides per page
-	5 Point Star
-	6 Point Star
 	6 slides per page
-	8 Point Star
 	9 slides per page
-	[No Sound]
-	[Stop Previous Sound]
-	Across
-	Add a category
-	Add a tag
-	Add a title
-	Add an author
-	Add comments
-	Airplane
-	Align Bottom
-	Align Center
-	Align Middle
-	Align Selected Objects
-	Align to Slide
-	Align Top
-	All Borders
 	Animation Painter
-	Appear
-	Arcs
-	As One Object
 	Back 0.25 seconds
-	Bean
 	Begin arrow
 	Begin size
-	Blinds
-	Body
-	Body font
-	Bold Flash
 	Bottom bevel
-	Bottom Border
 	Bottom left
 	Bottom right
-	Bounce
-	Bounce Left
-	Bounce Right
-	Box
 	Briefing
-	By Paragraph
-	Cameo
-	Camera
 	Cap type
 	Check Accessibility
-	Check for Issues
 	Checking for updates…
-	Chime
-	Choose a body font.
-	Choose a Diagram Graphic
-	Choose a heading font.
-	Click
-	Clock
-	Clockwise
-	Color Pulse
-	Comb
-	Complementary Color
 	Compose Text
 	Compound type
-	Contract
-	Conveyor
-	Coral Reef
-	Corner Point
-	Counterclockwise
-	Cover
-	Create PDF
-	Create PDF Document
-	Crescent Moon
-	Crush
-	Cube
-	Curtains
-	Curved Segment
-	Curved Square
-	Custom Path
-	Custom Range
 	Custom Show
 	Dark downward diagonal
 	Dark horizontal
@@ -92,256 +28,81 @@
 	Dashed horizontal
 	Dashed upward diagonal
 	Dashed vertical
-	Decaying Wave
 	Delete Surrounding Text
 	Diagonal brick
 	Diagonal cross
-	Diagonal Down Border
-	Diagonal Down Right
-	Diagonal Up Border
-	Diagonal Up Right
-	Diamonds From Left
-	Disappear
-	Dissolve
-	Dissolve In
-	Dissolve Out
 	Distance from ground
-	Doors
 	Dotted diamond
 	Dotted grid
-	Double Left
-	Double Right
 	Downward diagonal
-	Drape
-	Drum Roll
-	Dynamic Content
 	Edit Diagram Text
-	Edit Header & Footer
-	Ember
-	Emphasis
 	End arrow
-	End of slide show, click to exit.
 	End size
-	Enter a scheme name.
-	Entrance
 	Evening Talk
-	Exciting
 	Eyedropper: click the slide (Esc cancels)
-	Fade
-	Fall Over
-	Ferris Wheel
 	Field Notes
 	Fill & Line
-	Fill Color
-	Float In
-	Float Out
-	Fly In
-	Fly Out
-	Fly Through
-	Follow the layout
-	Football
 	Format Painter
 	Forward 0.25 seconds
-	Fracture
-	From Bottom
-	From Bottom-Left
-	From Left
-	From Right
-	From Top
-	Gallery
-	Glitter
 	Grab bag
-	Grow & Turn
-	Grow/Shrink
-	Harbor
-	Heading font
-	Heartbeat
-	Height (in):
-	Hexagons From Top
-	Hidden slides
-	Honeycomb
 	Horizontal brick
-	Horizontal Figure 8
-	In
 	in
 	Ink to Math
 	Ink to Text
 	Insert Picture in Diagram
 	Insert Picture in Diagram…
-	Inside Borders
-	Inside Horizontal Border
-	Inside Vertical Border
-	Inspect Presentation
 	Join type
-	Landscape Orientation
 	Large checkerboard
 	Large confetti
 	Large grid
-	Laser
-	Layouts
-	Left Border
 	Lesson
 	Light downward diagonal
 	Light horizontal
 	Light upward diagonal
 	Light vertical
-	Line Color
-	Link…
-	Loop de Loop
-	Loop Until Next Sound
-	Loops
-	Manage Presentation
-	Meadow
 	Media control
-	Morph
-	Motion Paths
 	Narrow horizontal
 	Narrow vertical
-	Neutron
-	New Presentation
-	New Window needs a slide
-	New Window needs an open presentation
-	Next ▶
-	No Border
-	No Fill
-	No Outline
 	No Recolor
-	No slides.
-	No Transform
-	Nocturne
 	nothing to print: no presentation is open
-	Object Color
-	Objects
-	Offset X
-	Offset Y
 	open a presentation first
 	Open Arrow
 	open the presentation to compare first
-	Orbit
-	Origami
-	Out
 	Outlined diamond
-	Outside Borders
-	Page Curl
-	Page Number
-	Pan
-	Parallelogram
-	Particles Out
-	PDF (*.pdf)
-	Peanut
-	Peek In
-	Peek Out
-	Peel Off
 	picking a Diagram picture needs the desktop app
 	Pictures are already at or below that resolution
 	Pitch
 	Plan\nBuild\nLaunch
-	Play from Current Slide
-	Play from Start
 	Play or pause media
-	Plus
-	Portrait Orientation
 	Present
-	Presenter View — DeckCraft
-	Prestige
-	Print All Slides
-	Print Current Slide
 	pt
-	Pulse
-	Push
 	Quarterly
-	Random Bars
-	Reveal
-	Right Border
-	Right Triangle
-	Ripple
-	Rise Up
-	S Curve 1
-	S Curve 2
-	Sample deck: Northern Lights
-	Scale X
-	Scale Y
 	Selection Pane
 	Set Transparent Color: click the colour in the picture (Esc cancels)
-	Shred
-	Shrink & Turn
-	Sine Wave
-	Single Left
-	Single Right
-	Sink Down
 	Size & Properties
 	size (pt)
-	Slate
-	Slide Image
 	Small checkerboard
 	Small confetti
 	Small grid
-	Smooth Point
-	Smoothly
 	Solid diamond
-	Specify the company
-	Specify the subject
-	Spin
-	Spinner
-	Spiral Left
-	Spiral Right
-	Spring
-	Stairs Down
-	Standard (4:3)
-	Start After Previous
-	Start from Beginning
-	Start On Click
-	Start With Previous
-	Straight Point
-	Straight Segment
-	Strips
-	Subtle
-	Switch
-	Swivel
-	Swoosh
-	Teardrop
-	Teeter
 	Text Options
-	The presentation has no sections. Add one with Home › Section.
-	There are no unsaved changes.
 	Thick Thin
 	Thin Thick
-	This presentation has never been saved.
-	This presentation has unsaved changes. Revert goes back to the saved file.
-	Through Black
 	tOGGLE cASE
 	Top bevel
-	Top Border
 	Top left
 	Top right
-	Trapezoid
-	Turns
-	Uncover
 	updates are handled by the browser: reload the page
 	Upward diagonal
 	URL…
-	Vertical Figure 8
-	Vertical In
-	Vortex
-	Wedge
-	Wheel
-	Whoosh
 	Wide downward diagonal
 	Wide upward diagonal
-	Width (in):
-	Wind
-	Wipe
 	X Rotation
 	Y Rotation
 	Z Rotation
 	Zig zag
-	Zigzag
-	Zoom and Rotate
-	Zoom on
-	Zoom…
 @plural	{n} presentation|{n} presentations
 	“{name}”
 	■ Stop
 	▶ Play All
 	▶ Play From
-	◀ Previous

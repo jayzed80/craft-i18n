@@ -776,7 +776,7 @@
 	Browsed by an individual (window)	個人で閲覧 (ウィンドウ)
 	Bubble	バブル
 	Bulleted	箇条書き
-	By	単位
+	By	幅
 	By Paragraph	段落別
 	Cameo	カメオ
 	Camera	カメラ
@@ -790,7 +790,7 @@
 	Chilly	冷たい
 	Chime	チャイム
 	Choose a body font.	本文のフォントを選択してください。
-	Choose a Diagram Graphic	図のグラフィックを選択
+	Choose a Diagram Graphic	図解のグラフィックを選択
 	Choose a font	フォントを選択
 	Choose a heading font.	見出しのフォントを選択してください。
 	Choose where to save	保存先を選択
@@ -827,7 +827,7 @@
 	Contrast {pct}	コントラスト {pct}
 	Contrast {pct}%	コントラスト {pct}%
 	Contrasting	対照的
-	Convert to Diagram	図に変換
+	Convert to Diagram	図解に変換
 	Convex	凸型
 	Conveyor	コンベヤー
 	Cool slant	クールスラント
@@ -869,8 +869,8 @@ dash style	Dash	破線
 	DeckCraft can't export “{format}”	DeckCraft は「{format}」をエクスポートできません
 	DeckCraft Presentation (*.deckcraft)	DeckCraft プレゼンテーション (*.deckcraft)
 	DeckCraft's own format: everything is kept	DeckCraft 独自の形式: すべてが保持されます
-	Decorative Text	装飾テキスト
-	Decorative Text style {n}	装飾テキスト スタイル {n}
+	Decorative Text	装飾文字
+	Decorative Text style {n}	装飾文字スタイル {n}
 	Delete Surrounding Text	前後のテキストを削除
 	Design Ideas	デザイン アイデア
 	Diagonal brick	斜めレンガ
@@ -879,11 +879,11 @@ dash style	Dash	破線
 	Diagonal Down Right	右下へ斜め
 	Diagonal Up Border	斜め罫線 (右上がり)
 	Diagonal Up Right	右上へ斜め
-	Diagram	図
-	Diagram Design	図のデザイン
-	Diagram items	図の要素
-	Diagram Styles	図のスタイル
-	Diagram text	図のテキスト
+	Diagram	図解
+	Diagram Design	図解のデザイン
+	Diagram items	図解の要素
+	Diagram Styles	図解のスタイル
+	Diagram text	図解のテキスト
 	Diamonds From Left	左からひし形
 	Dictionary: {name}	辞書: {name}
 	Disappear	消去
@@ -893,7 +893,7 @@ dash style	Dash	破線
 	Distance from ground	地面からの距離
 	Divot	くぼみ
 	Dk edge	暗いエッジ
-	Do not Autofit	自動調整しない
+	Do not Autofit	オートフィットしない
 	Doors	ドア
 	Dotted diamond	点線のひし形
 	Dotted grid	点線の格子
@@ -907,7 +907,7 @@ dash style	Dash	破線
 	Duration handle {n}	継続時間ハンドル {n}
 	Dynamic Content	動的コンテンツ
 	E-mail (96 ppi): minimise document size for sharing	電子メール (96 ppi): 共有用にドキュメントのサイズを最小化
-	Edit Diagram Text	図のテキストを編集
+	Edit Diagram Text	図解のテキストを編集
 	Edit Header & Footer	ヘッダーとフッターを編集
 	Ember	残り火
 	Emphasis	強調
@@ -950,7 +950,7 @@ dash style	Dash	破線
 	Forward 0.25 seconds	0.25 秒進む
 	Forward or Next	進む/次へ
 	Fracture	破砕
-	Fragment	断片
+	Fragment	断片化
 	Freezing	フリージング
 	French (France)	フランス語 (フランス)
 	From Bottom	下から
@@ -1011,8 +1011,8 @@ dash style	Dash	破線
 	Ink to Math	インクを数式に変換
 	Ink to Text	インクをテキストに変換
 	Inner	内側
-	Insert Picture in Diagram	図に画像を挿入
-	Insert Picture in Diagram…	図に画像を挿入…
+	Insert Picture in Diagram	図解に画像を挿入
+	Insert Picture in Diagram…	図解に画像を挿入…
 	Insert slides from {name} after the current slide:	{name} のスライドを現在のスライドの後に挿入:
 @plural	Inserted {n} slide|Inserted {n} slides	{n} 枚のスライドを挿入しました
 	Inset	インセット
@@ -1179,7 +1179,7 @@ dash style	Dash	破線
 	Perspective relaxed	透視投影 (緩やか)
 	Perspective relaxed moderately	透視投影 (やや緩やか)
 	Perspective right	透視投影 (右)
-	picking a Diagram picture needs the desktop app	図の画像を選択するには、デスクトップ アプリが必要です
+	picking a Diagram picture needs the desktop app	図解の画像を選択するには、デスクトップ アプリが必要です
 	Picture (PNG)	画像 (PNG)
 	Picture or texture fill	画像またはテクスチャの塗りつぶし
 	Pictures are already at or below that resolution	画像はすでにその解像度以下です
@@ -1203,7 +1203,7 @@ dash style	Dash	破線
 	PowerPoint Presentation (.pptx)	PowerPoint プレゼンテーション (.pptx)
 	Present	発表
 	Presentation Views	プレゼンテーションの表示
-	Presented by a speaker (full screen)	発表者として使用 (全画面)
+	Presented by a speaker (full screen)	発表者による発表 (全画面)
 	Presenter View — DeckCraft	発表者ビュー — DeckCraft
 	Prestige	プレステージ
 	Previewing animations	アニメーションをプレビュー中
@@ -1258,7 +1258,7 @@ dash style	Dash	破線
 	Scatter	散布図
 	Seconds per slide: enter {min} to {max}	スライドごとの秒数: {min} から {max} の値を入力してください
 	Section Zoom	セクションズーム
-	Select a Diagram graphic to edit its text.	図のグラフィックを選択してテキストを編集します。
+	Select a Diagram graphic to edit its text.	図解のグラフィックを選択してテキストを編集します。
 	Select a picture to rotate it or change brightness and contrast	画像を選択して回転、または明るさとコントラストを変更します
 	Selected text	選択したテキスト
 	Selection Pane	選択パネル
@@ -1379,7 +1379,7 @@ dash style	Dash	破線
 	This presentation has unsaved changes. Revert goes back to the saved file.	このプレゼンテーションには未保存の変更があります。[保存済みの状態に戻す] を実行すると、保存したファイルに戻ります。
 	This slide has no animations	このスライドにはアニメーションがありません
 	This slide has no title placeholder.	このスライドにはタイトルのプレースホルダーがありません。
-	Three pt	3 pt
+	Three pt	3 点照明
 	Through Black	黒を経由
 	Tick at least one slide to insert	挿入するスライドを 1 つ以上選択してください
 	Tight	狭く
@@ -1393,7 +1393,7 @@ dash style	Dash	破線
 	Translucent powder	半透明パウダー
 	Trapezoid	台形
 	Turns	ターン
-	Two pt	2 pt
+	Two pt	2 点照明
 	Uncover	アンカバー
 	updates are handled by the browser: reload the page	更新はブラウザで処理されます: ページを再読み込みしてください
 	Upward diagonal	右上がり斜線
@@ -1422,7 +1422,7 @@ dash style	Dash	破線
 	Width: enter {min} to {max} pixels	幅: {min} から {max} ピクセルの値を入力してください
 	Wind	風
 	Wipe	ワイプ
-	With	同時
+	With	置換後
 	With Previous	直前の動作と同時
 	WordArt style {n}	ワードアート スタイル {n}
 	X Rotation	X 回転
