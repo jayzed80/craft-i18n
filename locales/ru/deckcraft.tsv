@@ -1264,3 +1264,253 @@
 	◀ Previous	◀ Назад
 	◉ on	◉ вкл.
 	✏ on	✏ вкл.
+
+# Added 2026-12-24: the rows the fullest DeckCraft catalog (sk) has and this one lacked. AI-translated
+# (Claude Code, Opus 5.5) from the plain meaning of the English, using this locale's own catalogs as the
+# term list; not reviewed by a native speaker. Listed as Drafts in drafts/ru/deckcraft.tsv.
+	(missing)	(отсутствует)
+	100% Stacked Bar	Нормированная линейчатая с накоплением
+	100% Stacked Column	Нормированная столбчатая с накоплением
+	Accept All ({n})	Принять все ({n})
+	Action Button: {kind}	Управляющая кнопка: {kind}
+	Align text to the bottom of the cell	Выровнять текст по нижнему краю ячейки
+	Align text to the center of the cell	Выровнять текст по середине ячейки
+	Align text to the top of the cell	Выровнять текст по верхнему краю ячейки
+	Art deco	Ар-деко
+	At	Значение
+	Back or Previous	Назад или предыдущий
+	Balanced	Сбалансированный
+	Beginning	Начало
+	Body sample  {font}	Образец основного текста  {font}
+	Box and Whisker	Ящик с усами
+	Brick Scene	Кирпичная сцена
+	Bright room	Светлая комната
+	Brightness {pct}	Яркость {pct}
+	Brightness {pct}%	Яркость {pct}%
+	Bubble	Пузырьковая
+	By	На
+	Cartoon	Мультипликационный
+	Chilly	Холодный
+	Choose a SmartArt Graphic	Выбор рисунка SmartArt
+	Clear the tab at {pos}	Удалить позицию табуляции {pos}
+	Click icon to add chart	Щёлкните значок, чтобы добавить диаграмму
+	Click icon to add media	Щёлкните значок, чтобы добавить мультимедиа
+	Click icon to add picture	Щёлкните значок, чтобы добавить рисунок
+	Click icon to add SmartArt graphic	Щёлкните значок, чтобы добавить рисунок SmartArt
+	Click icon to add table	Щёлкните значок, чтобы добавить таблицу
+	Click to add subtitle	Щёлкните, чтобы добавить подзаголовок
+	Click to add title	Щёлкните, чтобы добавить заголовок
+	Clustered Bar	Линейчатая с группировкой
+	Clustered Column	Столбчатая с группировкой
+	Colorful	Разноцветный
+	Colorful Range - Accent Colors 2 to 3	Разноцветный диапазон - акценты 2–3
+	Colorful Range - Accent Colors 3 to 4	Разноцветный диапазон - акценты 3–4
+	Colorful Range - Accent Colors 4 to 5	Разноцветный диапазон - акценты 4–5
+	Colorful Range - Accent Colors 5 to 6	Разноцветный диапазон - акценты 5–6
+	Combo	Комбинированная
+	Compared with {name}	По сравнению с {name}
+	Content	Содержимое
+	Contrast {pct}	Контраст {pct}
+	Contrast {pct}%	Контраст {pct}%
+	Contrasting	Контрастный
+	Convert to SmartArt	Преобразовать в SmartArt
+	Convex	Выпуклый
+	Cool slant	Крутой наклон
+	Couldn't save AutoRecover information: {error}	Не удалось сохранить данные автовосстановления: {error}
+dash style	Dash	Штрих
+	Decimal	По разделителю
+	DeckCraft can't export “{format}”	DeckCraft не может экспортировать «{format}»
+	DeckCraft can't find “{text}”.	DeckCraft не удаётся найти «{text}».
+	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	В DeckCraft нет учётных записей: входить никуда не нужно, а ваши презентации остаются на вашем устройстве.
+	Decorative Text style {n}	Стиль декоративного текста {n}
+	Dictionary: {name}	Словарь: {name}
+	Divot	Углубление
+	Dk edge	Тёмный край
+	Doughnut	Кольцевая
+	Duration handle {n}	Маркер длительности {n}
+	Edit SmartArt Text	Редактировать текст SmartArt
+	End	Конец
+	English (United Kingdom)	Английский (Великобритания)
+	English (United States)	Английский (США)
+	Exactly	Точно
+	Exported {name}	Экспортировано: {name}
+	Filled Radar	Заполненная лепестковая
+@plural	First {n} slide|First {n} slides	Первый {n} слайд|Первые {n} слайда|Первые {n} слайдов
+	Flood	Заливающий
+	Foreground	Передний план
+	Forward or Next	Вперёд или следующий
+	Fragment	Фрагмент
+	Freezing	Морозный
+	French (France)	Французский (Франция)
+	Go to slide	Перейти к слайду
+	Go to slide {n}	Перейти к слайду {n}
+	Gradient Range - Accent 1	Градиентный диапазон - акцент 1
+	Gradient Range - Accent 2	Градиентный диапазон - акцент 2
+	Gradient Range - Accent 3	Градиентный диапазон - акцент 3
+	Gradient Range - Accent 4	Градиентный диапазон - акцент 4
+	Gradient Range - Accent 5	Градиентный диапазон - акцент 5
+	Gradient Range - Accent 6	Градиентный диапазон - акцент 6
+	Gradient stop {n}	Точка градиента {n}
+	Half	Половина
+	Hard edge	Жёсткий край
+	Harsh	Резкий
+	Has animation or transition	Есть анимация или переход
+	Heading sample  {font}	Образец заголовка  {font}
+	Hierarchy	Иерархия
+	Information	Сведения
+	Inner	Внутренняя
+	Insert Picture in SmartArt	Вставить рисунок в SmartArt
+	Insert Picture in SmartArt…	Вставить рисунок в SmartArt…
+	Insert slides from {name} after the current slide:	Вставить слайды из {name} после текущего слайда:
+@plural	Inserted {n} slide|Inserted {n} slides	Вставлен {n} слайд|Вставлено {n} слайда|Вставлено {n} слайдов
+	Inset	Вдавленный
+	Intense Effect	Интенсивный эффект
+	Isometric bottom down	Изометрия снизу вниз
+	Isometric bottom up	Изометрия снизу вверх
+	Isometric left down	Изометрия слева вниз
+	Isometric left up	Изометрия слева вверх
+	Isometric right down	Изометрия справа вниз
+	Isometric right up	Изометрия справа вверх
+	Isometric top down	Изометрия сверху вниз
+	Isometric top up	Изометрия сверху вверх
+	JPEG images (all slides)	Рисунки JPEG (все слайды)
+	Keep mouse cursor visible	Не скрывать указатель мыши
+	Legacy wireframe	Каркас (старый стиль)
+	Line with Markers	График с маркерами
+	Map	Карта
+	Masters	Образцы
+	Match {n} of {total} on slide {slide} (notes).	Совпадение {n} из {total} на слайде {slide} (заметки).
+	Match {n} of {total} on slide {slide}.	Совпадение {n} из {total} на слайде {slide}.
+	Measurement units	Единицы измерения
+	Media	Мультимедиа
+	Metal	Металл
+	Missing alternative text	Нет замещающего текста
+	Missing slide title	Нет заголовка слайда
+	Morning	Утро
+	Multiple	Множитель
+	Mute	Выключить звук
+	No glow	Без свечения
+	No recent presentations match “{query}”.	Нет недавних презентаций, соответствующих запросу «{query}».
+	No soft edges	Без сглаживания
+	No synonyms for "{word}".	Нет синонимов для «{word}».
+	No themes or templates match “{query}”.	Нет тем или шаблонов, соответствующих запросу «{query}».
+	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Словарь для языка {lang} не установлен, поэтому находятся только распространённые опечатки. Поместите пару файлов Hunspell .aff/.dic в {folder}.
+	Oblique bottom left	Наклонно снизу слева
+	Oblique bottom right	Наклонно снизу справа
+	Oblique top left	Наклонно сверху слева
+	Oblique top right	Наклонно сверху справа
+	On Click of {name}	При щелчке по {name}
+	Opening {name}…	Открытие {name}…
+	Orthographic front	Ортогонально спереди
+	Outer	Внешняя
+	Perspective above	Перспектива сверху
+	Perspective above left facing	Перспектива сверху, поворот влево
+	Perspective above right facing	Перспектива сверху, поворот вправо
+	Perspective below	Перспектива снизу
+	Perspective contrasting left facing	Контрастная перспектива, поворот влево
+	Perspective contrasting right facing	Контрастная перспектива, поворот вправо
+	Perspective front	Перспектива спереди
+	Perspective heroic extreme left facing	Героическая перспектива, крайний поворот влево
+	Perspective heroic extreme right facing	Героическая перспектива, крайний поворот вправо
+	Perspective heroic left facing	Героическая перспектива, поворот влево
+	Perspective heroic right facing	Героическая перспектива, поворот вправо
+	Perspective left	Перспектива слева
+	Perspective relaxed	Мягкая перспектива
+	Perspective relaxed moderately	Умеренно мягкая перспектива
+	Perspective right	Перспектива справа
+	Pie	Круговая
+	Plastic	Пластик
+	Polished	Полированный
+	Powder	Пудра
+	Presentation Views	Режимы просмотра презентации
+	Radar	Лепестковая
+	Reading the file: {seconds} s	Чтение файла: {seconds} с
+	Reject All ({n})	Отклонить все ({n})
+	Relaxed inset	Мягкое вдавливание
+	Remove Section && Slides	Удалить раздел и слайды
+@plural	Replaced {n} occurrence.|Replaced {n} occurrences.	Заменено {n} вхождение.|Заменено {n} вхождения.|Заменено {n} вхождений.
+	Replaced “{font}” with “{replacement}”.	Шрифт «{font}» заменён на «{replacement}».
+	Return	Возврат
+	Return to the audience window to resume the connection.	Вернитесь в окно для слушателей, чтобы возобновить соединение.
+	Riblet	Рубчик
+	Rotation {rot}°, brightness {brightness}, contrast {contrast}	Поворот {rot}°, яркость {brightness}, контраст {contrast}
+	Saturation {pct}	Насыщенность {pct}
+	Saturation {pct}%	Насыщенность {pct}%
+	Save to the page	Сохранить на странице
+	Saved {name}	Сохранено: {name}
+	Scale Height	Масштаб по высоте
+	Scale Width	Масштаб по ширине
+	Scatter	Точечная
+	Seconds per slide: enter {min} to {max}	Секунд на слайд: введите значение от {min} до {max}
+	Select a SmartArt graphic to edit its text.	Выделите рисунок SmartArt, чтобы изменить его текст.
+	Simple Fill	Простая заливка
+	Slide background fill	Заливка фона слайда
+	Slide inserted after {slide}	Слайд вставлен после слайда {slide}
+	Slide show	Показ слайдов
+	Slide {number}	Слайд {number}
+	Slide {n}	Слайд {n}
+	Slide {n} of {N}	Слайд {n} из {N}
+	Slide {n}: {issue}	Слайд {n}: {issue}
+	Slide {n}: {issue} — {name}	Слайд {n}: {issue} — {name}
+	Slide {n}: “{word}”	Слайд {n}: «{word}»
+	Slide {slide}   Total {total}	Слайд {slide}   Всего {total}
+	Slide {slide} changed	Слайд {slide} изменён
+	Slide {slide} deleted	Слайд {slide} удалён
+	Slide {slide} of {count}	Слайд {slide} из {count}
+	Slides Per\nPage: {n}	Слайдов на\nстранице: {n}
+	Slides: choose a range from 1 to {n}	Слайды: выберите диапазон от 1 до {n}
+	Slope	Уклон
+	SmartArt Design	Конструктор SmartArt
+	SmartArt items	Элементы SmartArt
+	SmartArt Styles	Стили SmartArt
+	SmartArt text	Текст SmartArt
+	Soft edge	Мягкий край
+	Soft round	Мягкое скругление
+	Softmetal	Мягкий металл
+	Solid	Сплошная
+	Stacked Area	Области с накоплением
+	Stacked Bar	Линейчатая с накоплением
+	Stacked Column	Столбчатая с накоплением
+	Stacked Line	График с накоплением
+	Still opening {name}	Открытие {name} продолжается
+	Stock	Биржевая
+	Stopped opening {name}	Открытие {name} остановлено
+	Style {n}	Стиль {n}
+	Subtle Effect	Слабый эффект
+	Sunrise	Восход
+	Sunset	Закат
+	Surface	Поверхность
+	Swedish	Шведский
+	The audience window has closed.	Окно для слушателей закрыто.
+	The audience window is not responding.	Окно для слушателей не отвечает.
+	The web build inserts album pictures from data passed to insert.photoAlbum	Веб-версия вставляет рисунки альбома из данных, переданных в insert.photoAlbum
+	This slide has no title placeholder.	На этом слайде нет заполнителя заголовка.
+	Three pt	Трёхточечный
+	Timing bar {n}	Полоса времени {n}
+	Translucent powder	Полупрозрачная пудра
+	Two pt	Двухточечный
+	Waiting for the audience window…	Ожидание окна для слушателей…
+	Warm matte	Тёплый матовый
+	Waterfall	Каскадная
+	White Outline	Белый контур
+	Width: enter {min} to {max} pixels	Ширина: введите значение от {min} до {max} пикселей
+	WordArt style {n}	Стиль WordArt {n}
+	Your name (comments)	Ваше имя (комментарии)
+	{char}  Bullet	{char}  Маркер
+	{color} hex	{color} (шестнадцатеричный код)
+	{kind} (click to change)	{kind} (щёлкните, чтобы изменить)
+	{label} color	{label}: цвет
+	{language} (not checked)	{language} (не проверено)
+	{name}  (dictionary)	{name}  (словарь)
+@plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} слайд)|{name} ({n} слайда)|{name} ({n} слайдов)
+	{name} Slide Master	Образец слайдов {name}
+@plural	{n} Column|{n} Columns	{n} столбец|{n} столбца|{n} столбцов
+@plural	{n} contributor|{n} contributors	{n} участник|{n} участника|{n} участников
+	{n} pt glow	Свечение {n} пт
+@plural	{n} Slide|{n} Slides	{n} слайд|{n} слайда|{n} слайдов
+	{path} — this file can't be found	{path} — не удаётся найти этот файл
+	{radius} pt glow	Свечение {radius} пт
+	{radius} pt soft edges	Сглаживание {radius} пт
+	{title} — Edited	{title} — изменено
+	“{font}” isn't used explicitly.	Шрифт «{font}» не используется явно.
+	“{name}” is not available yet.	«{name}» пока недоступно.
