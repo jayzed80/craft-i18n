@@ -1031,7 +1031,7 @@ menu	Modify	修正
 	Specify point	点を指定
 	Specify point on object for first tangent of circle	円の 1 つ目の接点となるオブジェクト上の点を指定
 	Specify point on object for second tangent of circle	円の 2 つ目の接点となるオブジェクト上の点を指定
-	Specify point on side to offset	オフセットする辺上の点を指定
+	Specify point on side to offset	オフセットする側の点を指定
 	Specify radius of arc	円弧の半径を指定
 	Specify radius of circle	円の半径を指定
 	Specify rotation angle	回転角度を指定
@@ -1052,7 +1052,7 @@ menu	Modify	修正
 	Specify second point on circle: _tan to	円上の 2 点目を指定: _tan to
 	Specify second point or <use first point as displacement>	2番目の点を指定、または <1番目の点をオフセットとして使用>
 	Specify second source point	2番目のソース点を指定
-	Specify side to offset	オフセットする辺を指定
+	Specify side to offset	オフセットする側を指定
 	Specify start angle	開始角度を指定
 	Specify start point	開始点を指定
 	Specify start point of arc	円弧の開始点を指定
