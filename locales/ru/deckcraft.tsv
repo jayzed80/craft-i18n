@@ -1265,7 +1265,7 @@
 	◉ on	◉ вкл.
 	✏ on	✏ вкл.
 
-# Added 2026-12-24: the rows the fullest DeckCraft catalog (sk) has and this one lacked. AI-translated
+# Added 2026-12-24: rows DeckCraft shows that the sk catalog has and this one lacked. AI-translated
 # (Claude Code, Opus 5.5) from the plain meaning of the English, using this locale's own catalogs as the
 # term list; not reviewed by a native speaker. Listed as Drafts in drafts/ru/deckcraft.tsv.
 	(missing)	(отсутствует)
@@ -1291,7 +1291,6 @@
 	By	На
 	Cartoon	Мультипликационный
 	Chilly	Холодный
-	Choose a SmartArt Graphic	Выбор рисунка SmartArt
 	Clear the tab at {pos}	Удалить позицию табуляции {pos}
 	Click icon to add chart	Щёлкните значок, чтобы добавить диаграмму
 	Click icon to add media	Щёлкните значок, чтобы добавить мультимедиа
@@ -1320,15 +1319,12 @@
 dash style	Dash	Штрих
 	Decimal	По разделителю
 	DeckCraft can't export “{format}”	DeckCraft не может экспортировать «{format}»
-	DeckCraft can't find “{text}”.	DeckCraft не удаётся найти «{text}».
-	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	В DeckCraft нет учётных записей: входить никуда не нужно, а ваши презентации остаются на вашем устройстве.
 	Decorative Text style {n}	Стиль декоративного текста {n}
 	Dictionary: {name}	Словарь: {name}
 	Divot	Углубление
 	Dk edge	Тёмный край
 	Doughnut	Кольцевая
 	Duration handle {n}	Маркер длительности {n}
-	Edit SmartArt Text	Редактировать текст SmartArt
 	End	Конец
 	English (United Kingdom)	Английский (Великобритания)
 	English (United States)	Английский (США)
@@ -1359,8 +1355,6 @@ dash style	Dash	Штрих
 	Hierarchy	Иерархия
 	Information	Сведения
 	Inner	Внутренняя
-	Insert Picture in SmartArt	Вставить рисунок в SmartArt
-	Insert Picture in SmartArt…	Вставить рисунок в SmartArt…
 	Insert slides from {name} after the current slide:	Вставить слайды из {name} после текущего слайда:
 @plural	Inserted {n} slide|Inserted {n} slides	Вставлен {n} слайд|Вставлено {n} слайда|Вставлено {n} слайдов
 	Inset	Вдавленный
@@ -1399,7 +1393,6 @@ dash style	Dash	Штрих
 	Oblique bottom right	Наклонно снизу справа
 	Oblique top left	Наклонно сверху слева
 	Oblique top right	Наклонно сверху справа
-	On Click of {name}	При щелчке по {name}
 	Opening {name}…	Открытие {name}…
 	Orthographic front	Ортогонально спереди
 	Outer	Внешняя
@@ -1437,12 +1430,10 @@ dash style	Dash	Штрих
 	Saturation {pct}	Насыщенность {pct}
 	Saturation {pct}%	Насыщенность {pct}%
 	Save to the page	Сохранить на странице
-	Saved {name}	Сохранено: {name}
 	Scale Height	Масштаб по высоте
 	Scale Width	Масштаб по ширине
 	Scatter	Точечная
 	Seconds per slide: enter {min} to {max}	Секунд на слайд: введите значение от {min} до {max}
-	Select a SmartArt graphic to edit its text.	Выделите рисунок SmartArt, чтобы изменить его текст.
 	Simple Fill	Простая заливка
 	Slide background fill	Заливка фона слайда
 	Slide inserted after {slide}	Слайд вставлен после слайда {slide}
@@ -1461,9 +1452,7 @@ dash style	Dash	Штрих
 	Slides: choose a range from 1 to {n}	Слайды: выберите диапазон от 1 до {n}
 	Slope	Уклон
 	SmartArt Design	Конструктор SmartArt
-	SmartArt items	Элементы SmartArt
 	SmartArt Styles	Стили SmartArt
-	SmartArt text	Текст SmartArt
 	Soft edge	Мягкий край
 	Soft round	Мягкое скругление
 	Softmetal	Мягкий металл
@@ -1483,7 +1472,6 @@ dash style	Dash	Штрих
 	Swedish	Шведский
 	The audience window has closed.	Окно для слушателей закрыто.
 	The audience window is not responding.	Окно для слушателей не отвечает.
-	The web build inserts album pictures from data passed to insert.photoAlbum	Веб-версия вставляет рисунки альбома из данных, переданных в insert.photoAlbum
 	This slide has no title placeholder.	На этом слайде нет заполнителя заголовка.
 	Three pt	Трёхточечный
 	Timing bar {n}	Полоса времени {n}
@@ -1501,14 +1489,12 @@ dash style	Dash	Штрих
 	{kind} (click to change)	{kind} (щёлкните, чтобы изменить)
 	{label} color	{label}: цвет
 	{language} (not checked)	{language} (не проверено)
-	{name}  (dictionary)	{name}  (словарь)
 @plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} слайд)|{name} ({n} слайда)|{name} ({n} слайдов)
 	{name} Slide Master	Образец слайдов {name}
 @plural	{n} Column|{n} Columns	{n} столбец|{n} столбца|{n} столбцов
 @plural	{n} contributor|{n} contributors	{n} участник|{n} участника|{n} участников
 	{n} pt glow	Свечение {n} пт
 @plural	{n} Slide|{n} Slides	{n} слайд|{n} слайда|{n} слайдов
-	{path} — this file can't be found	{path} — не удаётся найти этот файл
 	{radius} pt glow	Свечение {radius} пт
 	{radius} pt soft edges	Сглаживание {radius} пт
 	{title} — Edited	{title} — изменено

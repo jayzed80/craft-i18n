@@ -671,7 +671,7 @@
 	{label} value	Valeur de {label}
 	{name} options	Options de {name}
 
-# Added 2026-12-24: the rows the fullest DeckCraft catalog (sk) has and this one lacked. AI-translated
+# Added 2026-12-24: rows DeckCraft shows that the sk catalog has and this one lacked. AI-translated
 # (Claude Code, Opus 5.5) from the plain meaning of the English, using this locale's own catalogs as the
 # term list; not reviewed by a native speaker. Listed as Drafts in drafts/fr/deckcraft.tsv.
 	  Format:	  Format :
@@ -701,7 +701,6 @@
 	[Stop Previous Sound]	[Arrêter le son précédent]
 	a dictionaries folder	un dossier de dictionnaires
 	A fixed copy that keeps its layout on any device	Une copie figée qui conserve sa mise en page sur tout appareil
-	A photo album holds at most 48 pictures or text boxes	Un album photo contient au plus 48 images ou zones de texte
 	Accent 1	Accent 1
 	Accent 2	Accent 2
 	Accent 3	Accent 3
@@ -741,7 +740,6 @@
 	Align Top	Aligner en haut
 	All Borders	Toutes les bordures
 	All slides	Toutes les diapositives
-	All slides on	Toutes les diapositives : actif
 	Animated GIF (.gif)	GIF animé (.gif)
 	Animation Painter	Pinceau d'animation
 	Animation Pane	Panneau d'animation
@@ -765,7 +763,6 @@
 	Begin size	Taille de début
 	Beginning	Début
 	Bevel	Biseau
-	Black on	Noir : actif
 	Black Pen	Stylo noir
 	Blinds	Stores
 	Blue Pen	Stylo bleu
@@ -800,11 +797,8 @@
 	Capitalize Each Word	Majuscule À Chaque Mot
 	Cartoon	Dessin animé
 	Center Tab	Tabulation centrée
-	Change\nChart Type	Changer le type\nde graphique
-	Character spacing must be a number	L'espacement des caractères doit être un nombre
 	Check Accessibility	Vérifier l'accessibilité
 	Check for Issues	Rechercher les problèmes
-	Check\nAccessibility	Vérifier\nl'accessibilité
 	Checking for updates…	Recherche de mises à jour…
 	Chilly	Froid
 	Chime	Carillon
@@ -812,11 +806,9 @@
 	Choose a Diagram Graphic	Choisir un diagramme
 	Choose a font	Choisir une police
 	Choose a heading font.	Choisissez une police pour les titres.
-	Choose a slide to show it, or press G to return.	Choisissez une diapositive pour l'afficher, ou appuyez sur G pour revenir.
 	Choose where to save	Choisir l'emplacement d'enregistrement
 	Clear the tab at {pos}	Effacer la tabulation à {pos}
 	Click	Clic
-	Click the preview to zoom.	Cliquez sur l'aperçu pour zoomer.
 	Click the slide to zoom in. Esc cancels.	Cliquez sur la diapositive pour zoomer. Échap pour annuler.
 	Clock	Horloge
 	Clockwise	Sens horaire
@@ -880,7 +872,6 @@ dash style	Dash	Tiret
 	Decimal	Décimal
 	Decimal Tab	Tabulation décimale
 	DeckCraft can't export “{format}”	DeckCraft ne peut pas exporter « {format} »
-	DeckCraft can't find “{text}”.	DeckCraft ne trouve pas « {text} ».
 	DeckCraft Presentation (*.deckcraft)	Présentation DeckCraft (*.deckcraft)
 	DeckCraft's own format: everything is kept	Format propre à DeckCraft : tout est conservé
 	Decorative Text	Texte décoratif
@@ -908,8 +899,6 @@ dash style	Dash	Tiret
 	Divot	Creux
 	Dk edge	Bord foncé
 	Do not Autofit	Ne pas ajuster automatiquement
-	Do you want to save the changes you made to {what}?	Voulez-vous enregistrer les modifications apportées à {what} ?
-	Do you want to save the changes you made to “{name}”?	Voulez-vous enregistrer les modifications apportées à « {name} » ?
 	Doors	Portes
 	Dotted diamond	Losanges pointillés
 	Dotted grid	Grille pointillée
@@ -925,7 +914,6 @@ dash style	Dash	Tiret
 	E-mail (96 ppi): minimise document size for sharing	E-mail (96 ppp) : réduire la taille du document pour le partage
 	Edit Diagram Text	Modifier le texte du diagramme
 	Edit Header & Footer	Modifier l'en-tête et le pied de page
-	Email Address	Adresse e-mail
 	Ember	Braise
 	Emphasis	Emphase
 	End	Fin
@@ -936,7 +924,6 @@ dash style	Dash	Tiret
 	English (United Kingdom)	Anglais (Royaume-Uni)
 	English (United States)	Anglais (États-Unis)
 	Enter a scheme name.	Saisissez un nom de schéma.
-	Enter a zoom percent	Saisissez un pourcentage de zoom
 	Entrance	Entrée
 	Evening Talk	Conférence du soir
 	Exactly	Exactement
@@ -961,7 +948,6 @@ dash style	Dash	Tiret
 	Fly Out	Sortie en vol
 	Fly Through	Traversée en vol
 	Follow the layout	Suivre la mise en page
-	Font size must be a number	La taille de police doit être un nombre
 	Football	Ballon de football
 	Foreground	Premier plan
 	Format Painter	Pinceau de mise en forme
@@ -1021,14 +1007,11 @@ dash style	Dash	Tiret
 	Hierarchy	Hiérarchie
 	Highlighter	Surligneur
 	Honeycomb	Nid d'abeille
-	Horizontal (in):	Horizontal (po) :
 	Horizontal brick	Briques horizontales
 	Horizontal Figure 8	Huit horizontal
 	Hyperlink to:	Lien hypertexte vers :
 	In	Vers l'intérieur
 	in	po
-	Indent after text must be a number of inches	Le retrait après le texte doit être un nombre de pouces
-	Indent before text must be a number of inches	Le retrait avant le texte doit être un nombre de pouces
 	Information	Information
 	Ink to Math	Encre en équation
 	Ink to Text	Encre en texte
@@ -1077,7 +1060,6 @@ dash style	Dash	Tiret
 	Light upward diagonal	Diagonale montante claire
 	Light vertical	Verticale claire
 	Line Color	Couleur du trait
-	Line spacing must be a number	L'interligne doit être un nombre
 	Line with Markers	Courbe avec marqueurs
 	Link…	Lien…
 	Long Dash	Tiret long
@@ -1137,9 +1119,7 @@ dash style	Dash	Tiret
 	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Aucun dictionnaire {lang} n'est installé : seules les fautes d'orthographe courantes sont détectées. Placez une paire de fichiers Hunspell .aff/.dic dans {folder}.
 	Nocturne	Nocturne
 	Notes Pages	Pages de notes
-	Notes\nPage	Page de\nnotes
 	nothing to print: no presentation is open	rien à imprimer : aucune présentation n'est ouverte
-	Number must be a whole number from 1 to 16	Le nombre doit être un entier compris entre 1 et 16
 	Numbered	Numéroté
 	Object Color	Couleur de l'objet
 	Objects	Objets
@@ -1154,7 +1134,6 @@ dash style	Dash	Tiret
 	Offset X	Décalage X
 	Offset Y	Décalage Y
 	On Click	Au clic
-	On Click of {name}	Au clic sur {name}
 	open a presentation first	ouvrez d'abord une présentation
 	Open Arrow	Flèche ouverte
 	open the presentation to compare first	ouvrez d'abord la présentation à comparer
@@ -1170,7 +1149,6 @@ dash style	Dash	Tiret
 	Outline (.txt)	Plan (.txt)
 	Outline/RTF (*.rtf)	Plan/RTF (*.rtf)
 	Outline/RTF (.rtf)	Plan/RTF (.rtf)
-	Outline\nView	Mode\nPlan
 	Outlined diamond	Losanges contour
 	Outside Borders	Bordures extérieures
 	Oval ends	Extrémités ovales
@@ -1242,11 +1220,9 @@ dash style	Dash	Tiret
 	Pulse	Pulsation
 	Push	Pousser
 	Quarterly	Trimestriel
-	Quick\nStyles	Styles\nrapides
 	Radar	Radar
 	Random Bars	Barres aléatoires
 	Reading the file: {seconds} s	Lecture du fichier : {seconds} s
-	Reading\nView	Mode\nlecture
 	Red Pen	Stylo rouge
 	Reject All ({n})	Tout rejeter ({n})
 	Relaxed inset	Encastré détendu
@@ -1260,7 +1236,6 @@ dash style	Dash	Tiret
 	Return	Retour
 	Return to the audience window to resume the connection.	Revenez à la fenêtre du public pour reprendre la connexion.
 	Reuse Slides (Keep Source Formatting)…	Réutiliser les diapositives (conserver la mise en forme source)…
-	Reuse Slides needs the desktop app	Réutiliser les diapositives nécessite l'application de bureau
 	Reveal	Révéler
 	Revisions	Révisions
 	Riblet	Rainure
@@ -1271,7 +1246,6 @@ dash style	Dash	Tiret
 	Rise Up	Élévation
 	Rotate all text 270°	Faire pivoter tout le texte de 270°
 	Rotate all text 90°	Faire pivoter tout le texte de 90°
-	Rotation (°):	Rotation (°) :
 	Rotation {rot}°, brightness {brightness}, contrast {contrast}	Rotation {rot}°, luminosité {brightness}, contraste {contrast}
 	Round Dot	Point rond
 	Rounded	Arrondi
@@ -1282,14 +1256,8 @@ dash style	Dash	Tiret
 	Saturation {pct}	Saturation {pct}
 	Saturation {pct}%	Saturation {pct} %
 	Save to the page	Enregistrer sur la page
-	Saved {name}	{name} enregistré
-	Saving a copy needs a file picker, which this window doesn't have.	L'enregistrement d'une copie nécessite un sélecteur de fichiers, dont cette fenêtre ne dispose pas.
 	Scale Height	Échelle de hauteur
-	Scale height	Échelle de hauteur
-	Scale height (%):	Échelle de hauteur (%) :
 	Scale Width	Échelle de largeur
-	Scale width	Échelle de largeur
-	Scale width (%):	Échelle de largeur (%) :
 	Scale X	Échelle X
 	Scale Y	Échelle Y
 	Scatter	Nuage de points
@@ -1299,12 +1267,8 @@ dash style	Dash	Tiret
 	Select a picture to rotate it or change brightness and contrast	Sélectionnez une image pour la faire pivoter ou modifier sa luminosité et son contraste
 	Selected text	Texte sélectionné
 	Selection Pane	Volet de sélection
-	Selection\nPane	Volet de\nsélection
-	Send\nBackward	Reculer\nd'un niveau
 	Sentence case.	Majuscule en début de phrase.
 	Set Transparent Color: click the colour in the picture (Esc cancels)	Définir la couleur transparente : cliquez sur la couleur dans l'image (Échap pour annuler)
-	Set Up Show…	Configurer le diaporama…
-	Set Up\nSlide Show	Configurer le\ndiaporama
 	Show Slide	Afficher la diapositive
 	Shred	Déchiqueter
 	Shrink & Turn	Rétrécir et tourner
@@ -1337,7 +1301,6 @@ dash style	Dash	Tiret
 	Slide {slide} changed	Diapositive {slide} modifiée
 	Slide {slide} deleted	Diapositive {slide} supprimée
 	Slide {slide} of {count}	Diapositive {slide} sur {count}
-	Slide\nSorter	Tri des\ndiapositives
 	Slides Per\nPage: {n}	Diapositives par\npage : {n}
 	Slides: choose a range from 1 to {n}	Diapositives : choisissez une plage de 1 à {n}
 	Slide…	Diapositive…
@@ -1356,14 +1319,9 @@ dash style	Dash	Tiret
 	Solid fill	Remplissage uni
 	Solid line	Trait plein
 	Sound	Son
-	Sound:	Son :
 	Source on GitHub	Source sur GitHub
 	Spacing after	Espacement après
-	Spacing after must be a number	L'espacement après doit être un nombre
 	Spacing before	Espacement avant
-	Spacing before must be a number	L'espacement avant doit être un nombre
-	Spacing must be from 0 to 22 inches	L'espacement doit être compris entre 0 et 22 pouces
-	Special indent must be a number of inches	Le retrait spécial doit être un nombre de pouces
 	Specify the company	Indiquer la société
 	Specify the subject	Indiquer le sujet
 	Spin	Rotation
@@ -1382,7 +1340,6 @@ dash style	Dash	Tiret
 	Start from Beginning	Démarrer à partir du début
 	Start On Click	Démarrer au clic
 	Start With Previous	Démarrer avec la précédente
-	Start:	Début :
 	Stealth end	Extrémité furtive
 	Still opening {name}	Ouverture de {name} toujours en cours
 	Stock	Boursier
@@ -1404,11 +1361,9 @@ dash style	Dash	Tiret
 	Teardrop	Larme
 	Teeter	Bascule
 	Text boxes have no picture options	Les zones de texte n'ont pas d'options d'image
-	Text is longer than 400 characters	Le texte dépasse 400 caractères
 	Text Options	Options de texte
 	Text Pane	Panneau de texte
 	That file is empty	Ce fichier est vide
-	That picture is larger than 32 MB	Cette image dépasse 32 Mo
 	The audience window has closed.	La fenêtre du public s'est fermée.
 	The audience window is not responding.	La fenêtre du public ne répond pas.
 	The current slide as a compressed picture	La diapositive actuelle sous forme d'image compressée
@@ -1418,13 +1373,11 @@ dash style	Dash	Tiret
 	The presentation has no sections. Add one with Home › Section.	La présentation ne contient aucune section. Ajoutez-en une via Accueil › Section.
 	The slide titles and bullet text as plain text	Les titres des diapositives et le texte à puces en texte brut
 	The slide titles and bullet text for word processors	Les titres des diapositives et le texte à puces pour les traitements de texte
-	The web build inserts album pictures from data passed to insert.photoAlbum	La version web insère les images de l'album à partir des données transmises à insert.photoAlbum
 	There are no unsaved changes.	Il n'y a aucune modification non enregistrée.
 	There are no unsaved presentations to recover	Il n'y a aucune présentation non enregistrée à récupérer
 	Thesaurus	Dictionnaire des synonymes
 	Thick Thin	Épais-fin
 	Thin Thick	Fin-épais
-	This Document	Ce document
 	This presentation has never been saved.	Cette présentation n'a jamais été enregistrée.
 	This presentation has unsaved changes. Revert goes back to the saved file.	Cette présentation contient des modifications non enregistrées. Rétablir revient au fichier enregistré.
 	This slide has no animations	Cette diapositive ne contient aucune animation
@@ -1444,13 +1397,11 @@ dash style	Dash	Tiret
 	Trapezoid	Trapèze
 	Turns	Virages
 	Two pt	Deux pt
-	Type the text for the new text box	Saisissez le texte de la nouvelle zone de texte
 	Uncover	Découvrir
 	updates are handled by the browser: reload the page	les mises à jour sont gérées par le navigateur : rechargez la page
 	Upward diagonal	Diagonale montante
 	URL…	URL…
 	Use Destination Theme	Utiliser le thème de destination
-	Vertical (in):	Vertical (po) :
 	Vertical Figure 8	Huit vertical
 	Vertical In	Vertical vers l'intérieur
 	Very Loose	Très espacé
@@ -1462,10 +1413,8 @@ dash style	Dash	Tiret
 	Warm matte	Mat chaud
 	Waterfall	Cascade
 	Web (150 ppi): good for web pages and projectors	Web (150 ppp) : adapté aux pages web et aux projecteurs
-	Web Page or File	Page web ou fichier
 	Wedge	Coin
 	Wheel	Roue
-	White on	Blanc : actif
 	White Outline	Contour blanc
 	Whole presentation	Toute la présentation
 	Whoosh	Souffle
@@ -1492,7 +1441,6 @@ dash style	Dash	Tiret
 	{kind} (click to change)	{kind} (cliquez pour modifier)
 	{label} color	Couleur de {label}
 	{language} (not checked)	{language} (non vérifié)
-	{name}  (dictionary)	{name}  (dictionnaire)
 @plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} diapositive)|{name} ({n} diapositives)
 	{name} Slide Master	Masque de diapositive {name}
 @plural	{n} Column|{n} Columns	{n} colonne|{n} colonnes
@@ -1500,7 +1448,6 @@ dash style	Dash	Tiret
 @plural	{n} presentation|{n} presentations	{n} présentation|{n} présentations
 	{n} pt glow	Lueur {n} pt
 @plural	{n} Slide|{n} Slides	{n} diapositive|{n} diapositives
-	{path} — this file can't be found	{path} — ce fichier est introuvable
 	{radius} pt glow	Lueur {radius} pt
 	{radius} pt soft edges	Bords adoucis {radius} pt
 	{title} — Edited	{title} — Modifié
@@ -1511,5 +1458,3 @@ dash style	Dash	Tiret
 	▶ Play All	▶ Tout lire
 	▶ Play From	▶ Lire à partir de
 	◀ Previous	◀ Précédent
-	◉ on	◉ actif
-	✏ on	✏ actif

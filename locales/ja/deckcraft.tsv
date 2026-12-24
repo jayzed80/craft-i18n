@@ -656,7 +656,7 @@
 	{label} value	{label} の値
 	{name} options	{name} のオプション
 
-# Added 2026-12-24: the rows the fullest DeckCraft catalog (sk) has and this one lacked. AI-translated
+# Added 2026-12-24: rows DeckCraft shows that the sk catalog has and this one lacked. AI-translated
 # (Claude Code, Opus 5.5) from the plain meaning of the English, using this locale's own catalogs as the
 # term list; not reviewed by a native speaker. Listed as Drafts in drafts/ja/deckcraft.tsv.
 	  Format:	  書式:
@@ -686,7 +686,6 @@
 	[Stop Previous Sound]	[前のサウンドを停止]
 	a dictionaries folder	辞書フォルダー
 	A fixed copy that keeps its layout on any device	どのデバイスでもレイアウトが保たれる固定コピー
-	A photo album holds at most 48 pictures or text boxes	フォトアルバムに入れられる画像またはテキストボックスは最大 48 個です
 	Accent 1	アクセント 1
 	Accent 2	アクセント 2
 	Accent 3	アクセント 3
@@ -726,7 +725,6 @@
 	Align Top	上揃え
 	All Borders	すべての罫線
 	All slides	すべてのスライド
-	All slides on	すべてのスライド表示: オン
 	Alt\nText	代替\nテキスト
 	Animated GIF (.gif)	アニメーション GIF (.gif)
 	Animation Painter	アニメーションペインター
@@ -752,7 +750,6 @@
 	Begin size	始点のサイズ
 	Beginning	先頭
 	Bevel	ベベル
-	Black on	黒画面: オン
 	Black Pen	黒のペン
 	Blinds	ブラインド
 	Blue Pen	青のペン
@@ -787,7 +784,6 @@
 	Capitalize Each Word	各単語の先頭を大文字にする
 	Cartoon	漫画風
 	Center Tab	中央揃えタブ
-	Character spacing must be a number	文字間隔には数値を入力してください
 	Check Accessibility	アクセシビリティを確認
 	Check for Issues	問題のチェック
 	Checking for updates…	アップデートを確認しています…
@@ -797,7 +793,6 @@
 	Choose a Diagram Graphic	図のグラフィックを選択
 	Choose a font	フォントを選択
 	Choose a heading font.	見出しのフォントを選択してください。
-	Choose a slide to show it, or press G to return.	表示するスライドを選択するか、G キーを押して戻ります。
 	Choose where to save	保存先を選択
 	Clear the tab at {pos}	{pos} のタブ位置をクリア
 	Click	クリック
@@ -806,7 +801,6 @@
 	Click icon to add picture	アイコンをクリックして画像を追加
 	Click icon to add SmartArt graphic	アイコンをクリックして SmartArt グラフィックを追加
 	Click icon to add table	アイコンをクリックして表を追加
-	Click the preview to zoom.	プレビューをクリックしてズームします。
 	Click the slide to zoom in. Esc cancels.	スライドをクリックして拡大します。Esc でキャンセルします。
 	Click to add first slide	クリックして最初のスライドを追加
 	Click to add subtitle	クリックしてサブタイトルを追加
@@ -873,7 +867,6 @@ dash style	Dash	破線
 	Decimal	小数点揃え
 	Decimal Tab	小数点揃えタブ
 	DeckCraft can't export “{format}”	DeckCraft は「{format}」をエクスポートできません
-	DeckCraft can't find “{text}”.	DeckCraft は「{text}」を見つけられません。
 	DeckCraft Presentation (*.deckcraft)	DeckCraft プレゼンテーション (*.deckcraft)
 	DeckCraft's own format: everything is kept	DeckCraft 独自の形式: すべてが保持されます
 	Decorative Text	装飾テキスト
@@ -901,8 +894,6 @@ dash style	Dash	破線
 	Divot	くぼみ
 	Dk edge	暗いエッジ
 	Do not Autofit	自動調整しない
-	Do you want to save the changes you made to {what}?	{what} への変更を保存しますか?
-	Do you want to save the changes you made to “{name}”?	「{name}」への変更を保存しますか?
 	Doors	ドア
 	Dotted diamond	点線のひし形
 	Dotted grid	点線の格子
@@ -918,9 +909,6 @@ dash style	Dash	破線
 	E-mail (96 ppi): minimise document size for sharing	電子メール (96 ppi): 共有用にドキュメントのサイズを最小化
 	Edit Diagram Text	図のテキストを編集
 	Edit Header & Footer	ヘッダーとフッターを編集
-	Edit\nData	データを\n編集
-	Edit\nShape	図形の\n編集
-	Email Address	メールアドレス
 	Ember	残り火
 	Emphasis	強調
 	End	終了
@@ -931,7 +919,6 @@ dash style	Dash	破線
 	English (United Kingdom)	英語 (イギリス)
 	English (United States)	英語 (米国)
 	Enter a scheme name.	スキーム名を入力してください。
-	Enter a zoom percent	ズームの割合を入力
 	Entrance	開始
 	Evening Talk	イブニングトーク
 	Exactly	固定値
@@ -956,7 +943,6 @@ dash style	Dash	破線
 	Fly Out	フライアウト
 	Fly Through	フライスルー
 	Follow the layout	レイアウトに従う
-	Font size must be a number	フォントサイズには数値を入力してください
 	Football	フットボール
 	Foreground	前景
 	Format Painter	書式のコピー
@@ -977,7 +963,6 @@ dash style	Dash	破線
 	From Top	上から
 	From top left	左上から
 	From top right	右上から
-	From\nBeginning	最初\nから
 	Full Page Slides	フルページサイズのスライド
 	Funnel	じょうご
 	Gallery	ギャラリー
@@ -1017,20 +1002,14 @@ dash style	Dash	破線
 	Hierarchy	階層
 	Highlighter	蛍光ペン
 	Honeycomb	ハニカム
-	Horizontal (in):	横位置 (インチ):
 	Horizontal brick	横レンガ
 	Horizontal Figure 8	横 8 の字
 	Hyperlink to:	ハイパーリンク先:
 	In	イン
 	in	インチ
-	Indent after text must be a number of inches	テキスト後のインデントにはインチ単位の数値を入力してください
-	Indent before text must be a number of inches	テキスト前のインデントにはインチ単位の数値を入力してください
 	Information	情報
 	Ink to Math	インクを数式に変換
 	Ink to Text	インクをテキストに変換
-	Ink to\nMath	インクを\n数式に変換
-	Ink to\nShape	インクを\n図形に変換
-	Ink to\nText	インクを\nテキストに変換
 	Inner	内側
 	Insert Picture in Diagram	図に画像を挿入
 	Insert Picture in Diagram…	図に画像を挿入…
@@ -1075,7 +1054,6 @@ dash style	Dash	破線
 	Light upward diagonal	薄い右上がり斜線
 	Light vertical	薄い縦線
 	Line Color	線の色
-	Line spacing must be a number	行間には数値を入力してください
 	Line with Markers	マーカー付き折れ線
 	Link…	リンク…
 	Long Dash	長破線
@@ -1097,7 +1075,6 @@ dash style	Dash	破線
 	Media control	メディアコントロール
 	Medium (960 px wide)	中 (幅 960 px)
 	Merge\nCells	セルの\n結合
-	Merge\nShapes	図形を\n結合
 	Metal	メタル
 	Mirror type	ミラーの種類
 	Missing alternative text	代替テキストがありません
@@ -1137,9 +1114,7 @@ dash style	Dash	破線
 	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	{lang} の辞書がインストールされていないため、よくあるスペルミスのみ検出されます。Hunspell の .aff/.dic ファイルの組を {folder} に配置してください。
 	Nocturne	ノクターン
 	Notes Pages	ノートページ
-	Notes\nPage	ノート\nページ
 	nothing to print: no presentation is open	印刷するものがありません: プレゼンテーションが開かれていません
-	Number must be a whole number from 1 to 16	数は 1 から 16 までの整数で入力してください
 	Numbered	段落番号
 	Object Color	オブジェクトの色
 	Objects	オブジェクト
@@ -1154,7 +1129,6 @@ dash style	Dash	破線
 	Offset X	オフセット X
 	Offset Y	オフセット Y
 	On Click	クリック時
-	On Click of {name}	{name} のクリック時
 	open a presentation first	先にプレゼンテーションを開いてください
 	Open Arrow	オープン矢印
 	open the presentation to compare first	先に比較するプレゼンテーションを開いてください
@@ -1170,7 +1144,6 @@ dash style	Dash	破線
 	Outline (.txt)	アウトライン (.txt)
 	Outline/RTF (*.rtf)	アウトライン/RTF (*.rtf)
 	Outline/RTF (.rtf)	アウトライン/RTF (.rtf)
-	Outline\nView	アウトライン\n表示
 	Outlined diamond	枠付きひし形
 	Outside Borders	外枠
 	Oval ends	楕円の端
@@ -1242,11 +1215,9 @@ dash style	Dash	破線
 	Pulse	パルス
 	Push	プッシュ
 	Quarterly	四半期
-	Quick\nStyles	クイック\nスタイル
 	Radar	レーダー
 	Random Bars	ランダムストライプ
 	Reading the file: {seconds} s	ファイルを読み込み中: {seconds} 秒
-	Reading\nView	読書\nビュー
 	Red Pen	赤のペン
 	Reject All ({n})	すべて拒否 ({n})
 	Relaxed inset	緩やかなインセット
@@ -1260,7 +1231,6 @@ dash style	Dash	破線
 	Return	戻る
 	Return to the audience window to resume the connection.	接続を再開するには、視聴者用ウィンドウに戻ってください。
 	Reuse Slides (Keep Source Formatting)…	スライドを再利用 (元の書式を保持)…
-	Reuse Slides needs the desktop app	スライドの再利用にはデスクトップ アプリが必要です
 	Reveal	リビール
 	Revisions	変更履歴
 	Riblet	リブレット
@@ -1271,7 +1241,6 @@ dash style	Dash	破線
 	Rise Up	ライズアップ
 	Rotate all text 270°	すべてのテキストを 270° 回転
 	Rotate all text 90°	すべてのテキストを 90° 回転
-	Rotation (°):	回転 (°):
 	Rotation {rot}°, brightness {brightness}, contrast {contrast}	回転 {rot}°、明るさ {brightness}、コントラスト {contrast}
 	Round Dot	丸点線
 	Rounded	丸型
@@ -1282,14 +1251,8 @@ dash style	Dash	破線
 	Saturation {pct}	彩度 {pct}
 	Saturation {pct}%	彩度 {pct}%
 	Save to the page	ページに保存
-	Saved {name}	{name} を保存しました
-	Saving a copy needs a file picker, which this window doesn't have.	コピーを保存するにはファイル選択ダイアログが必要ですが、このウィンドウにはありません。
 	Scale Height	高さの倍率
-	Scale height	高さの倍率
-	Scale height (%):	高さの倍率 (%):
 	Scale Width	幅の倍率
-	Scale width	幅の倍率
-	Scale width (%):	幅の倍率 (%):
 	Scale X	倍率 X
 	Scale Y	倍率 Y
 	Scatter	散布図
@@ -1302,7 +1265,6 @@ dash style	Dash	破線
 	Selection Pane…	選択パネル…
 	Sentence case.	文頭のみ大文字。
 	Set Transparent Color: click the colour in the picture (Esc cancels)	透明色を設定: 画像内の色をクリック (Esc でキャンセル)
-	Set Up Show…	スライドショーの設定…
 	Set Up Slide Show…	スライドショーの設定…
 	Show Slide	スライドを表示
 	Shred	シュレッド
@@ -1336,7 +1298,6 @@ dash style	Dash	破線
 	Slide {slide} changed	スライド {slide} が変更されました
 	Slide {slide} deleted	スライド {slide} が削除されました
 	Slide {slide} of {count}	スライド {slide} / {count}
-	Slide\nSorter	スライド\n一覧
 	Slides Per\nPage: {n}	ページあたりの\nスライド数: {n}
 	Slides: choose a range from 1 to {n}	スライド: 1 から {n} の範囲を選択してください
 	Slide…	スライド…
@@ -1355,14 +1316,9 @@ dash style	Dash	破線
 	Solid fill	塗りつぶし (単色)
 	Solid line	線 (単色)
 	Sound	サウンド
-	Sound:	サウンド:
 	Source on GitHub	GitHub のソース
 	Spacing after	段落後の間隔
-	Spacing after must be a number	段落後の間隔には数値を入力してください
 	Spacing before	段落前の間隔
-	Spacing before must be a number	段落前の間隔には数値を入力してください
-	Spacing must be from 0 to 22 inches	間隔は 0 から 22 インチの範囲で指定してください
-	Special indent must be a number of inches	特殊インデントにはインチ単位の数値を入力してください
 	Specify the company	会社名を指定
 	Specify the subject	件名を指定
 	Spin	スピン
@@ -1381,7 +1337,6 @@ dash style	Dash	破線
 	Start from Beginning	最初から開始
 	Start On Click	クリック時に開始
 	Start With Previous	直前の動作と同時に開始
-	Start:	開始:
 	Stealth end	終点: ステルス矢印
 	Still opening {name}	まだ {name} を開いています
 	Stock	株価
@@ -1403,11 +1358,9 @@ dash style	Dash	破線
 	Teardrop	涙形
 	Teeter	シーソー
 	Text boxes have no picture options	テキストボックスには画像オプションがありません
-	Text is longer than 400 characters	テキストが 400 文字を超えています
 	Text Options	テキストオプション
 	Text Pane	テキストパネル
 	That file is empty	そのファイルは空です
-	That picture is larger than 32 MB	その画像は 32 MB を超えています
 	The audience window has closed.	視聴者用ウィンドウが閉じられました。
 	The audience window is not responding.	視聴者用ウィンドウが応答していません。
 	The current slide as a compressed picture	現在のスライドを圧縮画像として
@@ -1417,13 +1370,11 @@ dash style	Dash	破線
 	The presentation has no sections. Add one with Home › Section.	このプレゼンテーションにはセクションがありません。[ホーム] › [セクション] で追加してください。
 	The slide titles and bullet text as plain text	スライドのタイトルと箇条書きをプレーンテキストとして
 	The slide titles and bullet text for word processors	スライドのタイトルと箇条書きをワープロ向けに
-	The web build inserts album pictures from data passed to insert.photoAlbum	Web 版では、insert.photoAlbum に渡されたデータからアルバムの画像を挿入します
 	There are no unsaved changes.	未保存の変更はありません。
 	There are no unsaved presentations to recover	復元する未保存のプレゼンテーションはありません
 	Thesaurus	類義語辞典
 	Thick Thin	二重線 (太・細)
 	Thin Thick	二重線 (細・太)
-	This Document	このドキュメント
 	This presentation has never been saved.	このプレゼンテーションは一度も保存されていません。
 	This presentation has unsaved changes. Revert goes back to the saved file.	このプレゼンテーションには未保存の変更があります。[保存済みの状態に戻す] を実行すると、保存したファイルに戻ります。
 	This slide has no animations	このスライドにはアニメーションがありません
@@ -1443,13 +1394,11 @@ dash style	Dash	破線
 	Trapezoid	台形
 	Turns	ターン
 	Two pt	2 pt
-	Type the text for the new text box	新しいテキストボックスのテキストを入力
 	Uncover	アンカバー
 	updates are handled by the browser: reload the page	更新はブラウザで処理されます: ページを再読み込みしてください
 	Upward diagonal	右上がり斜線
 	URL…	URL…
 	Use Destination Theme	貼り付け先のテーマを使用
-	Vertical (in):	縦位置 (インチ):
 	Vertical Figure 8	縦 8 の字
 	Vertical In	縦方向イン
 	Very Loose	非常に広く
@@ -1461,10 +1410,8 @@ dash style	Dash	破線
 	Warm matte	ウォームマット
 	Waterfall	ウォーターフォール
 	Web (150 ppi): good for web pages and projectors	Web (150 ppi): Web ページやプロジェクター向け
-	Web Page or File	Web ページまたはファイル
 	Wedge	くさび形
 	Wheel	ホイール
-	White on	白画面: オン
 	White Outline	白の枠線
 	Whole presentation	プレゼンテーション全体
 	Whoosh	風切り音
@@ -1492,7 +1439,6 @@ dash style	Dash	破線
 	{kind} (click to change)	{kind} (クリックして変更)
 	{label} color	{label} の色
 	{language} (not checked)	{language} (未確認)
-	{name}  (dictionary)	{name}  (dictionary)
 @plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} スライド)
 	{name} Slide Master	{name} スライドマスター
 @plural	{n} Column|{n} Columns	{n} 列
@@ -1500,7 +1446,6 @@ dash style	Dash	破線
 @plural	{n} presentation|{n} presentations	{n} 件のプレゼンテーション
 	{n} pt glow	{n} pt グロー
 @plural	{n} Slide|{n} Slides	{n} スライド
-	{path} — this file can't be found	{path} — このファイルが見つかりません
 	{radius} pt glow	{radius} pt グロー
 	{radius} pt soft edges	{radius} pt ソフトエッジ
 	{title} — Edited	{title} — 編集済み
@@ -1511,5 +1456,3 @@ dash style	Dash	破線
 	▶ Play All	▶ すべて再生
 	▶ Play From	▶ ここから再生
 	◀ Previous	◀ 前へ
-	◉ on	◉ オン
-	✏ on	✏ オン

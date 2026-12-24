@@ -22,7 +22,6 @@
 	By
 	Cartoon
 	Chilly
-	Choose a SmartArt Graphic
 	Clear the tab at {pos}
 	Click icon to add chart
 	Click icon to add media
@@ -51,15 +50,12 @@
 dash style	Dash
 	Decimal
 	DeckCraft can't export “{format}”
-	DeckCraft can't find “{text}”.
-	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.
 	Decorative Text style {n}
 	Dictionary: {name}
 	Divot
 	Dk edge
 	Doughnut
 	Duration handle {n}
-	Edit SmartArt Text
 	End
 	English (United Kingdom)
 	English (United States)
@@ -90,8 +86,6 @@ dash style	Dash
 	Hierarchy
 	Information
 	Inner
-	Insert Picture in SmartArt
-	Insert Picture in SmartArt…
 	Insert slides from {name} after the current slide:
 @plural	Inserted {n} slide|Inserted {n} slides
 	Inset
@@ -130,7 +124,6 @@ dash style	Dash
 	Oblique bottom right
 	Oblique top left
 	Oblique top right
-	On Click of {name}
 	Opening {name}…
 	Orthographic front
 	Outer
@@ -168,12 +161,10 @@ dash style	Dash
 	Saturation {pct}
 	Saturation {pct}%
 	Save to the page
-	Saved {name}
 	Scale Height
 	Scale Width
 	Scatter
 	Seconds per slide: enter {min} to {max}
-	Select a SmartArt graphic to edit its text.
 	Simple Fill
 	Slide background fill
 	Slide inserted after {slide}
@@ -192,9 +183,7 @@ dash style	Dash
 	Slides: choose a range from 1 to {n}
 	Slope
 	SmartArt Design
-	SmartArt items
 	SmartArt Styles
-	SmartArt text
 	Soft edge
 	Soft round
 	Softmetal
@@ -214,7 +203,6 @@ dash style	Dash
 	Swedish
 	The audience window has closed.
 	The audience window is not responding.
-	The web build inserts album pictures from data passed to insert.photoAlbum
 	This slide has no title placeholder.
 	Three pt
 	Timing bar {n}
@@ -232,14 +220,12 @@ dash style	Dash
 	{kind} (click to change)
 	{label} color
 	{language} (not checked)
-	{name}  (dictionary)
 @plural	{name} ({n} slide)|{name} ({n} slides)
 	{name} Slide Master
 @plural	{n} Column|{n} Columns
 @plural	{n} contributor|{n} contributors
 	{n} pt glow
 @plural	{n} Slide|{n} Slides
-	{path} — this file can't be found
 	{radius} pt glow
 	{radius} pt soft edges
 	{title} — Edited

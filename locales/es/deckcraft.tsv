@@ -673,7 +673,7 @@
 	{label} value	Valor {label}
 	{name} options	Opciones de {name}
 
-# Added 2026-12-24: the rows the fullest DeckCraft catalog (sk) has and this one lacked. AI-translated
+# Added 2026-12-24: rows DeckCraft shows that the sk catalog has and this one lacked. AI-translated
 # (Claude Code, Opus 5.5) from the plain meaning of the English, using this locale's own catalogs as the
 # term list; not reviewed by a native speaker. Listed as Drafts in drafts/es/deckcraft.tsv.
 	  Format:	  Formato:
@@ -703,7 +703,6 @@
 	[Stop Previous Sound]	[Detener sonido anterior]
 	a dictionaries folder	una carpeta de diccionarios
 	A fixed copy that keeps its layout on any device	Una copia fija que mantiene su diseño en cualquier dispositivo
-	A photo album holds at most 48 pictures or text boxes	Un álbum de fotografías admite como máximo 48 imágenes o cuadros de texto
 	Accent 1	Acento 1
 	Accent 2	Acento 2
 	Accent 3	Acento 3
@@ -743,7 +742,6 @@
 	Align Top	Alinear arriba
 	All Borders	Todos los bordes
 	All slides	Todas las diapositivas
-	All slides on	Todas las diapositivas: activado
 	Animated GIF (.gif)	GIF animado (.gif)
 	Animation Painter	Copiar animación
 	Animation Pane	Panel de animación
@@ -767,7 +765,6 @@
 	Begin size	Tamaño inicial
 	Beginning	Principio
 	Bevel	Bisel
-	Black on	Negro: activado
 	Black Pen	Pluma negra
 	Blinds	Persianas
 	Blue Pen	Pluma azul
@@ -802,7 +799,6 @@
 	Capitalize Each Word	Poner En Mayúscula Cada Palabra
 	Cartoon	Caricatura
 	Center Tab	Tabulación central
-	Character spacing must be a number	El espaciado de caracteres debe ser un número
 	Check Accessibility	Comprobar accesibilidad
 	Check for Issues	Comprobar si hay problemas
 	Checking for updates…	Buscando actualizaciones…
@@ -812,7 +808,6 @@
 	Choose a Diagram Graphic	Elegir un gráfico de diagrama
 	Choose a font	Elija una fuente
 	Choose a heading font.	Elija una fuente de encabezado.
-	Choose a slide to show it, or press G to return.	Elija una diapositiva para mostrarla o presione G para volver.
 	Choose where to save	Elija dónde guardar
 	Clear the tab at {pos}	Borrar la tabulación en {pos}
 	Click	Clic
@@ -821,7 +816,6 @@
 	Click icon to add picture	Haga clic en el ícono para agregar una imagen
 	Click icon to add SmartArt graphic	Haga clic en el ícono para agregar un gráfico SmartArt
 	Click icon to add table	Haga clic en el ícono para agregar una tabla
-	Click the preview to zoom.	Haga clic en la vista previa para hacer zoom.
 	Click the slide to zoom in. Esc cancels.	Haga clic en la diapositiva para acercar. Esc cancela.
 	Click to add first slide	Haga clic para agregar la primera diapositiva
 	Click to add subtitle	Haga clic para agregar subtítulo
@@ -888,7 +882,6 @@ dash style	Dash	Guion
 	Decimal	Decimal
 	Decimal Tab	Tabulación decimal
 	DeckCraft can't export “{format}”	DeckCraft no puede exportar “{format}”
-	DeckCraft can't find “{text}”.	DeckCraft no encuentra “{text}”.
 	DeckCraft Presentation (*.deckcraft)	Presentación de DeckCraft (*.deckcraft)
 	DeckCraft's own format: everything is kept	Formato propio de DeckCraft: se conserva todo
 	Decorative Text	Texto decorativo
@@ -916,8 +909,6 @@ dash style	Dash	Guion
 	Divot	Hendidura
 	Dk edge	Borde oscuro
 	Do not Autofit	No autoajustar
-	Do you want to save the changes you made to {what}?	¿Desea guardar los cambios realizados en {what}?
-	Do you want to save the changes you made to “{name}”?	¿Desea guardar los cambios realizados en “{name}”?
 	Doors	Puertas
 	Dotted diamond	Rombo punteado
 	Dotted grid	Cuadrícula punteada
@@ -933,7 +924,6 @@ dash style	Dash	Guion
 	E-mail (96 ppi): minimise document size for sharing	Correo electrónico (96 ppp): minimizar el tamaño del documento para compartir
 	Edit Diagram Text	Editar texto del diagrama
 	Edit Header & Footer	Editar encabezado y pie de página
-	Email Address	Dirección de correo electrónico
 	Ember	Brasa
 	Emphasis	Énfasis
 	End	Fin
@@ -944,7 +934,6 @@ dash style	Dash	Guion
 	English (United Kingdom)	Inglés (Reino Unido)
 	English (United States)	Inglés (Estados Unidos)
 	Enter a scheme name.	Escriba un nombre para la combinación.
-	Enter a zoom percent	Escriba un porcentaje de zoom
 	Entrance	Entrada
 	Evening Talk	Charla vespertina
 	Exactly	Exacto
@@ -969,7 +958,6 @@ dash style	Dash	Guion
 	Fly Out	Salir volando
 	Fly Through	Atravesar volando
 	Follow the layout	Seguir el diseño
-	Font size must be a number	El tamaño de fuente debe ser un número
 	Football	Balón
 	Foreground	Primer plano
 	Format Painter	Copiar formato
@@ -1029,14 +1017,11 @@ dash style	Dash	Guion
 	Hierarchy	Jerarquía
 	Highlighter	Marcador de resaltado
 	Honeycomb	Panal
-	Horizontal (in):	Horizontal (pulg):
 	Horizontal brick	Ladrillo horizontal
 	Horizontal Figure 8	Ocho horizontal
 	Hyperlink to:	Hipervínculo a:
 	In	Hacia dentro
 	in	pulg
-	Indent after text must be a number of inches	La sangría después del texto debe ser un número de pulgadas
-	Indent before text must be a number of inches	La sangría antes del texto debe ser un número de pulgadas
 	Information	Información
 	Ink to Math	Entrada de lápiz a matemáticas
 	Ink to Text	Entrada de lápiz a texto
@@ -1084,7 +1069,6 @@ dash style	Dash	Guion
 	Light upward diagonal	Diagonal ascendente clara
 	Light vertical	Vertical clara
 	Line Color	Color de línea
-	Line spacing must be a number	El interlineado debe ser un número
 	Line with Markers	Línea con marcadores
 	Link…	Vínculo…
 	Long Dash	Guion largo
@@ -1144,9 +1128,7 @@ dash style	Dash	Guion
 	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	No hay ningún diccionario de {lang} instalado, por lo que solo se detectan errores ortográficos comunes. Coloque un par .aff/.dic de Hunspell en {folder}.
 	Nocturne	Nocturno
 	Notes Pages	Páginas de notas
-	Notes\nPage	Página de\nnotas
 	nothing to print: no presentation is open	nada para imprimir: no hay ninguna presentación abierta
-	Number must be a whole number from 1 to 16	El número debe ser un entero de 1 a 16
 	Numbered	Numerada
 	Object Color	Color del objeto
 	Objects	Objetos
@@ -1161,7 +1143,6 @@ dash style	Dash	Guion
 	Offset X	Desplazamiento X
 	Offset Y	Desplazamiento Y
 	On Click	Al hacer clic
-	On Click of {name}	Al hacer clic en {name}
 	open a presentation first	abra primero una presentación
 	Open Arrow	Flecha abierta
 	open the presentation to compare first	abra primero la presentación que desea comparar
@@ -1177,7 +1158,6 @@ dash style	Dash	Guion
 	Outline (.txt)	Esquema (.txt)
 	Outline/RTF (*.rtf)	Esquema/RTF (*.rtf)
 	Outline/RTF (.rtf)	Esquema/RTF (.rtf)
-	Outline\nView	Vista de\nesquema
 	Outlined diamond	Rombo con contorno
 	Outside Borders	Bordes exteriores
 	Oval ends	Extremos ovalados
@@ -1252,7 +1232,6 @@ dash style	Dash	Guion
 	Radar	Radial
 	Random Bars	Barras aleatorias
 	Reading the file: {seconds} s	Leyendo el archivo: {seconds} s
-	Reading\nView	Vista de\nlectura
 	Red Pen	Pluma roja
 	Reject All ({n})	Rechazar todo ({n})
 	Relaxed inset	Hundido relajado
@@ -1266,7 +1245,6 @@ dash style	Dash	Guion
 	Return	Volver
 	Return to the audience window to resume the connection.	Vuelva a la ventana del público para reanudar la conexión.
 	Reuse Slides (Keep Source Formatting)…	Volver a utilizar diapositivas (mantener formato de origen)…
-	Reuse Slides needs the desktop app	Volver a utilizar diapositivas requiere la aplicación de escritorio
 	Reveal	Revelar
 	Revisions	Revisiones
 	Riblet	Ribete
@@ -1277,7 +1255,6 @@ dash style	Dash	Guion
 	Rise Up	Elevar
 	Rotate all text 270°	Girar todo el texto 270°
 	Rotate all text 90°	Girar todo el texto 90°
-	Rotation (°):	Rotación (°):
 	Rotation {rot}°, brightness {brightness}, contrast {contrast}	Rotación {rot}°, brillo {brightness}, contraste {contrast}
 	Round Dot	Punto redondo
 	Rounded	Redondeado
@@ -1288,14 +1265,8 @@ dash style	Dash	Guion
 	Saturation {pct}	Saturación {pct}
 	Saturation {pct}%	Saturación {pct}%
 	Save to the page	Guardar en la página
-	Saved {name}	Se guardó {name}
-	Saving a copy needs a file picker, which this window doesn't have.	Guardar una copia requiere un selector de archivos, que esta ventana no tiene.
 	Scale Height	Escalar alto
-	Scale height	Escalar alto
-	Scale height (%):	Escalar alto (%):
 	Scale Width	Escalar ancho
-	Scale width	Escalar ancho
-	Scale width (%):	Escalar ancho (%):
 	Scale X	Escala X
 	Scale Y	Escala Y
 	Scatter	Dispersión
@@ -1307,7 +1278,6 @@ dash style	Dash	Guion
 	Selection Pane	Panel de selección
 	Sentence case.	Tipo oración.
 	Set Transparent Color: click the colour in the picture (Esc cancels)	Definir color transparente: haga clic en el color de la imagen (Esc cancela)
-	Set Up Show…	Configurar presentación…
 	Show Slide	Mostrar diapositiva
 	Shred	Triturar
 	Shrink & Turn	Reducir y girar
@@ -1340,7 +1310,6 @@ dash style	Dash	Guion
 	Slide {slide} changed	Diapositiva {slide} modificada
 	Slide {slide} deleted	Diapositiva {slide} eliminada
 	Slide {slide} of {count}	Diapositiva {slide} de {count}
-	Slide\nSorter	Clasificador de\ndiapositivas
 	Slides Per\nPage: {n}	Diapositivas por\npágina: {n}
 	Slides: choose a range from 1 to {n}	Diapositivas: elija un intervalo de 1 a {n}
 	Slide…	Diapositiva…
@@ -1359,14 +1328,9 @@ dash style	Dash	Guion
 	Solid fill	Relleno sólido
 	Solid line	Línea sólida
 	Sound	Sonido
-	Sound:	Sonido:
 	Source on GitHub	Código fuente en GitHub
 	Spacing after	Espaciado posterior
-	Spacing after must be a number	El espaciado posterior debe ser un número
 	Spacing before	Espaciado anterior
-	Spacing before must be a number	El espaciado anterior debe ser un número
-	Spacing must be from 0 to 22 inches	El espaciado debe estar entre 0 y 22 pulgadas
-	Special indent must be a number of inches	La sangría especial debe ser un número de pulgadas
 	Specify the company	Especifique la compañía
 	Specify the subject	Especifique el asunto
 	Spin	Girar
@@ -1385,7 +1349,6 @@ dash style	Dash	Guion
 	Start from Beginning	Iniciar desde el principio
 	Start On Click	Iniciar al hacer clic
 	Start With Previous	Iniciar con la anterior
-	Start:	Inicio:
 	Stealth end	Extremo en punta
 	Still opening {name}	Todavía se está abriendo {name}
 	Stock	Cotizaciones
@@ -1407,11 +1370,9 @@ dash style	Dash	Guion
 	Teardrop	Lágrima
 	Teeter	Balancear
 	Text boxes have no picture options	Los cuadros de texto no tienen opciones de imagen
-	Text is longer than 400 characters	El texto tiene más de 400 caracteres
 	Text Options	Opciones de texto
 	Text Pane	Panel de texto
 	That file is empty	Ese archivo está vacío
-	That picture is larger than 32 MB	Esa imagen ocupa más de 32 MB
 	The audience window has closed.	La ventana del público se ha cerrado.
 	The audience window is not responding.	La ventana del público no responde.
 	The current slide as a compressed picture	La diapositiva actual como imagen comprimida
@@ -1421,13 +1382,11 @@ dash style	Dash	Guion
 	The presentation has no sections. Add one with Home › Section.	La presentación no tiene secciones. Agregue una con Inicio › Sección.
 	The slide titles and bullet text as plain text	Los títulos de las diapositivas y el texto con viñetas como texto sin formato
 	The slide titles and bullet text for word processors	Los títulos de las diapositivas y el texto con viñetas para procesadores de texto
-	The web build inserts album pictures from data passed to insert.photoAlbum	La versión web inserta las imágenes del álbum a partir de los datos pasados a insert.photoAlbum
 	There are no unsaved changes.	No hay cambios sin guardar.
 	There are no unsaved presentations to recover	No hay presentaciones sin guardar para recuperar
 	Thesaurus	Sinónimos
 	Thick Thin	Grueso fino
 	Thin Thick	Fino grueso
-	This Document	Este documento
 	This presentation has never been saved.	Esta presentación nunca se ha guardado.
 	This presentation has unsaved changes. Revert goes back to the saved file.	Esta presentación tiene cambios sin guardar. Revertir vuelve al archivo guardado.
 	This slide has no animations	Esta diapositiva no tiene animaciones
@@ -1447,13 +1406,11 @@ dash style	Dash	Guion
 	Trapezoid	Trapecio
 	Turns	Giros
 	Two pt	Dos pto
-	Type the text for the new text box	Escriba el texto del nuevo cuadro de texto
 	Uncover	Descubrir
 	updates are handled by the browser: reload the page	el navegador gestiona las actualizaciones: vuelva a cargar la página
 	Upward diagonal	Diagonal ascendente
 	URL…	URL…
 	Use Destination Theme	Usar tema de destino
-	Vertical (in):	Vertical (pulg):
 	Vertical Figure 8	Ocho vertical
 	Vertical In	Vertical hacia dentro
 	Very Loose	Muy amplio
@@ -1465,10 +1422,8 @@ dash style	Dash	Guion
 	Warm matte	Mate cálido
 	Waterfall	Cascada
 	Web (150 ppi): good for web pages and projectors	Web (150 ppp): adecuado para páginas web y proyectores
-	Web Page or File	Página web o archivo
 	Wedge	Cuña
 	Wheel	Rueda
-	White on	Blanco: activado
 	White Outline	Contorno blanco
 	Whole presentation	Toda la presentación
 	Whoosh	Zumbido
@@ -1495,7 +1450,6 @@ dash style	Dash	Guion
 	{kind} (click to change)	{kind} (haga clic para cambiar)
 	{label} color	Color de {label}
 	{language} (not checked)	{language} (no revisado)
-	{name}  (dictionary)	{name}  (diccionario)
 @plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} diapositiva)|{name} ({n} diapositivas)
 	{name} Slide Master	Patrón de diapositivas {name}
 @plural	{n} Column|{n} Columns	{n} columna|{n} columnas
@@ -1503,7 +1457,6 @@ dash style	Dash	Guion
 @plural	{n} presentation|{n} presentations	{n} presentación|{n} presentaciones
 	{n} pt glow	Iluminado de {n} pto
 @plural	{n} Slide|{n} Slides	{n} diapositiva|{n} diapositivas
-	{path} — this file can't be found	{path} — no se encuentra este archivo
 	{radius} pt glow	Iluminado de {radius} pto
 	{radius} pt soft edges	Bordes suaves de {radius} pto
 	{title} — Edited	{title} — Editado
@@ -1514,5 +1467,3 @@ dash style	Dash	Guion
 	▶ Play All	▶ Reproducir todo
 	▶ Play From	▶ Reproducir desde
 	◀ Previous	◀ Anterior
-	◉ on	◉ activado
-	✏ on	✏ activado

@@ -27,7 +27,6 @@
 	Align to Slide
 	Align Top
 	All Borders
-	All slides on
 	Animation Painter
 	Appear
 	Arcs
@@ -36,7 +35,6 @@
 	Bean
 	Begin arrow
 	Begin size
-	Black on
 	Blinds
 	Body
 	Body font
@@ -108,8 +106,6 @@
 	Dissolve In
 	Dissolve Out
 	Distance from ground
-	Do you want to save the changes you made to {what}?
-	Do you want to save the changes you made to “{name}”?
 	Doors
 	Dotted diamond
 	Dotted grid
@@ -164,7 +160,6 @@
 	Hexagons From Top
 	Hidden slides
 	Honeycomb
-	Horizontal (in):
 	Horizontal brick
 	Horizontal Figure 8
 	In
@@ -214,9 +209,7 @@
 	No slides.
 	No Transform
 	Nocturne
-	Notes\nPage
 	nothing to print: no presentation is open
-	Number must be a whole number from 1 to 16
 	Object Color
 	Objects
 	Offset X
@@ -227,7 +220,6 @@
 	Orbit
 	Origami
 	Out
-	Outline\nView
 	Outlined diamond
 	Outside Borders
 	Page Curl
@@ -259,25 +251,18 @@
 	Push
 	Quarterly
 	Random Bars
-	Reading\nView
 	Reveal
 	Right Border
 	Right Triangle
 	Ripple
 	Rise Up
-	Rotation (°):
 	S Curve 1
 	S Curve 2
 	Sample deck: Northern Lights
-	Scale height
-	Scale height (%):
-	Scale width
-	Scale width (%):
 	Scale X
 	Scale Y
 	Selection Pane
 	Set Transparent Color: click the colour in the picture (Esc cancels)
-	Set Up Show…
 	Shred
 	Shrink & Turn
 	Sine Wave
@@ -288,15 +273,12 @@
 	size (pt)
 	Slate
 	Slide Image
-	Slide\nSorter
 	Small checkerboard
 	Small confetti
 	Small grid
 	Smooth Point
 	Smoothly
 	Solid diamond
-	Sound:
-	Spacing must be from 0 to 22 inches
 	Specify the company
 	Specify the subject
 	Spin
@@ -310,7 +292,6 @@
 	Start from Beginning
 	Start On Click
 	Start With Previous
-	Start:
 	Straight Point
 	Straight Segment
 	Strips
@@ -339,13 +320,11 @@
 	updates are handled by the browser: reload the page
 	Upward diagonal
 	URL…
-	Vertical (in):
 	Vertical Figure 8
 	Vertical In
 	Vortex
 	Wedge
 	Wheel
-	White on
 	Whoosh
 	Wide downward diagonal
 	Wide upward diagonal
@@ -366,5 +345,3 @@
 	▶ Play All
 	▶ Play From
 	◀ Previous
-	◉ on
-	✏ on

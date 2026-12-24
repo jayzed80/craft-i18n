@@ -1149,7 +1149,7 @@ dash style	Dash	Strich
 @plural	{n} Slide|{n} Slides	{n} Folie|{n} Folien
 @plural	{n} contributor|{n} contributors	{n} mitwirkende Person|{n} Mitwirkende
 
-# Added 2026-12-24: the rows the fullest DeckCraft catalog (sk) has and this one lacked. AI-translated
+# Added 2026-12-24: rows DeckCraft shows that the sk catalog has and this one lacked. AI-translated
 # (Claude Code, Opus 5.5) from the plain meaning of the English, using this locale's own catalogs as the
 # term list; not reviewed by a native speaker. Listed as Drafts in drafts/de/deckcraft.tsv.
 	  Format:	  Format:
@@ -1180,7 +1180,6 @@ dash style	Dash	Strich
 	Align to Slide	An Folie ausrichten
 	Align Top	Oben ausrichten
 	All Borders	Alle Rahmenlinien
-	All slides on	Alle Folien an
 	Animation Painter	Animation übertragen
 	Appear	Erscheinen
 	Arcs	Bögen
@@ -1189,7 +1188,6 @@ dash style	Dash	Strich
 	Bean	Bohne
 	Begin arrow	Anfangspfeil
 	Begin size	Anfangsgröße
-	Black on	Schwarz an
 	Blinds	Jalousie
 	Body	Textkörper
 	Body font	Textschriftart
@@ -1261,8 +1259,6 @@ dash style	Dash	Strich
 	Dissolve In	Auflösend einblenden
 	Dissolve Out	Auflösend ausblenden
 	Distance from ground	Abstand vom Boden
-	Do you want to save the changes you made to {what}?	Möchten Sie die Änderungen an {what} speichern?
-	Do you want to save the changes you made to “{name}”?	Möchten Sie die Änderungen an „{name}“ speichern?
 	Doors	Türen
 	Dotted diamond	Gepunktete Raute
 	Dotted grid	Gepunktetes Raster
@@ -1317,7 +1313,6 @@ dash style	Dash	Strich
 	Hexagons From Top	Sechsecke von oben
 	Hidden slides	Ausgeblendete Folien
 	Honeycomb	Bienenwabe
-	Horizontal (in):	Horizontal (Zoll):
 	Horizontal brick	Horizontale Ziegel
 	Horizontal Figure 8	Horizontale Acht
 	In	Hinein
@@ -1367,9 +1362,7 @@ dash style	Dash	Strich
 	No slides.	Keine Folien.
 	No Transform	Keine Transformation
 	Nocturne	Nocturne
-	Notes\nPage	Notizen-\nseite
 	nothing to print: no presentation is open	nichts zu drucken: keine Präsentation geöffnet
-	Number must be a whole number from 1 to 16	Die Zahl muss eine ganze Zahl von 1 bis 16 sein
 	Object Color	Objektfarbe
 	Objects	Objekte
 	Offset X	Versatz X
@@ -1380,7 +1373,6 @@ dash style	Dash	Strich
 	Orbit	Umlaufbahn
 	Origami	Origami
 	Out	Heraus
-	Outline\nView	Gliederungs-\nansicht
 	Outlined diamond	Umrandete Raute
 	Outside Borders	Rahmenlinien außen
 	Page Curl	Seite aufrollen
@@ -1412,25 +1404,18 @@ dash style	Dash	Strich
 	Push	Schieben
 	Quarterly	Quartalsbericht
 	Random Bars	Zufällige Balken
-	Reading\nView	Lese-\nansicht
 	Reveal	Enthüllen
 	Right Border	Rahmenlinie rechts
 	Right Triangle	Rechtwinkliges Dreieck
 	Ripple	Kräuseln
 	Rise Up	Aufsteigen
-	Rotation (°):	Drehung (°):
 	S Curve 1	S-Kurve 1
 	S Curve 2	S-Kurve 2
 	Sample deck: Northern Lights	Beispielpräsentation: Nordlichter
-	Scale height	Höhe skalieren
-	Scale height (%):	Höhe skalieren (%):
-	Scale width	Breite skalieren
-	Scale width (%):	Breite skalieren (%):
 	Scale X	Skalierung X
 	Scale Y	Skalierung Y
 	Selection Pane	Auswahlbereich
 	Set Transparent Color: click the colour in the picture (Esc cancels)	Transparente Farbe bestimmen: auf die Farbe im Bild klicken (Esc bricht ab)
-	Set Up Show…	Bildschirmpräsentation einrichten…
 	Shred	Schreddern
 	Shrink & Turn	Verkleinern und drehen
 	Sine Wave	Sinuswelle
@@ -1441,15 +1426,12 @@ dash style	Dash	Strich
 	size (pt)	Größe (pt)
 	Slate	Schiefer
 	Slide Image	Folienbild
-	Slide\nSorter	Folien-\nsortierung
 	Small checkerboard	Kleines Schachbrett
 	Small confetti	Kleines Konfetti
 	Small grid	Kleines Raster
 	Smooth Point	Glatter Punkt
 	Smoothly	Gleichmäßig
 	Solid diamond	Gefüllte Raute
-	Sound:	Sound:
-	Spacing must be from 0 to 22 inches	Der Abstand muss zwischen 0 und 22 Zoll liegen
 	Specify the company	Unternehmen angeben
 	Specify the subject	Thema angeben
 	Spin	Rotieren
@@ -1463,7 +1445,6 @@ dash style	Dash	Strich
 	Start from Beginning	Von Beginn an starten
 	Start On Click	Beim Klicken starten
 	Start With Previous	Mit Vorheriger starten
-	Start:	Start:
 	Straight Point	Gerader Punkt
 	Straight Segment	Gerades Segment
 	Strips	Streifen
@@ -1492,13 +1473,11 @@ dash style	Dash	Strich
 	updates are handled by the browser: reload the page	Updates übernimmt der Browser: Seite neu laden
 	Upward diagonal	Diagonale nach oben
 	URL…	URL…
-	Vertical (in):	Vertikal (Zoll):
 	Vertical Figure 8	Vertikale Acht
 	Vertical In	Vertikal hinein
 	Vortex	Wirbel
 	Wedge	Keil
 	Wheel	Rad
-	White on	Weiß an
 	Whoosh	Wusch
 	Wide downward diagonal	Breite Diagonale nach unten
 	Wide upward diagonal	Breite Diagonale nach oben
@@ -1519,5 +1498,3 @@ dash style	Dash	Strich
 	▶ Play All	▶ Alle wiedergeben
 	▶ Play From	▶ Wiedergeben ab
 	◀ Previous	◀ Zurück
-	◉ on	◉ an
-	✏ on	✏ an

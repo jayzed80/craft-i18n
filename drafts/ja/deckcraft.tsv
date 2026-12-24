@@ -26,7 +26,6 @@
 	[Stop Previous Sound]
 	a dictionaries folder
 	A fixed copy that keeps its layout on any device
-	A photo album holds at most 48 pictures or text boxes
 	Accent 1
 	Accent 2
 	Accent 3
@@ -66,7 +65,6 @@
 	Align Top
 	All Borders
 	All slides
-	All slides on
 	Alt\nText
 	Animated GIF (.gif)
 	Animation Painter
@@ -92,7 +90,6 @@
 	Begin size
 	Beginning
 	Bevel
-	Black on
 	Black Pen
 	Blinds
 	Blue Pen
@@ -127,7 +124,6 @@
 	Capitalize Each Word
 	Cartoon
 	Center Tab
-	Character spacing must be a number
 	Check Accessibility
 	Check for Issues
 	Checking for updates…
@@ -137,7 +133,6 @@
 	Choose a Diagram Graphic
 	Choose a font
 	Choose a heading font.
-	Choose a slide to show it, or press G to return.
 	Choose where to save
 	Clear the tab at {pos}
 	Click
@@ -146,7 +141,6 @@
 	Click icon to add picture
 	Click icon to add SmartArt graphic
 	Click icon to add table
-	Click the preview to zoom.
 	Click the slide to zoom in. Esc cancels.
 	Click to add first slide
 	Click to add subtitle
@@ -213,7 +207,6 @@ dash style	Dash
 	Decimal
 	Decimal Tab
 	DeckCraft can't export “{format}”
-	DeckCraft can't find “{text}”.
 	DeckCraft Presentation (*.deckcraft)
 	DeckCraft's own format: everything is kept
 	Decorative Text
@@ -241,8 +234,6 @@ dash style	Dash
 	Divot
 	Dk edge
 	Do not Autofit
-	Do you want to save the changes you made to {what}?
-	Do you want to save the changes you made to “{name}”?
 	Doors
 	Dotted diamond
 	Dotted grid
@@ -258,9 +249,6 @@ dash style	Dash
 	E-mail (96 ppi): minimise document size for sharing
 	Edit Diagram Text
 	Edit Header & Footer
-	Edit\nData
-	Edit\nShape
-	Email Address
 	Ember
 	Emphasis
 	End
@@ -271,7 +259,6 @@ dash style	Dash
 	English (United Kingdom)
 	English (United States)
 	Enter a scheme name.
-	Enter a zoom percent
 	Entrance
 	Evening Talk
 	Exactly
@@ -296,7 +283,6 @@ dash style	Dash
 	Fly Out
 	Fly Through
 	Follow the layout
-	Font size must be a number
 	Football
 	Foreground
 	Format Painter
@@ -317,7 +303,6 @@ dash style	Dash
 	From Top
 	From top left
 	From top right
-	From\nBeginning
 	Full Page Slides
 	Funnel
 	Gallery
@@ -357,20 +342,14 @@ dash style	Dash
 	Hierarchy
 	Highlighter
 	Honeycomb
-	Horizontal (in):
 	Horizontal brick
 	Horizontal Figure 8
 	Hyperlink to:
 	In
 	in
-	Indent after text must be a number of inches
-	Indent before text must be a number of inches
 	Information
 	Ink to Math
 	Ink to Text
-	Ink to\nMath
-	Ink to\nShape
-	Ink to\nText
 	Inner
 	Insert Picture in Diagram
 	Insert Picture in Diagram…
@@ -415,7 +394,6 @@ dash style	Dash
 	Light upward diagonal
 	Light vertical
 	Line Color
-	Line spacing must be a number
 	Line with Markers
 	Link…
 	Long Dash
@@ -437,7 +415,6 @@ dash style	Dash
 	Media control
 	Medium (960 px wide)
 	Merge\nCells
-	Merge\nShapes
 	Metal
 	Mirror type
 	Missing alternative text
@@ -477,9 +454,7 @@ dash style	Dash
 	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.
 	Nocturne
 	Notes Pages
-	Notes\nPage
 	nothing to print: no presentation is open
-	Number must be a whole number from 1 to 16
 	Numbered
 	Object Color
 	Objects
@@ -494,7 +469,6 @@ dash style	Dash
 	Offset X
 	Offset Y
 	On Click
-	On Click of {name}
 	open a presentation first
 	Open Arrow
 	open the presentation to compare first
@@ -510,7 +484,6 @@ dash style	Dash
 	Outline (.txt)
 	Outline/RTF (*.rtf)
 	Outline/RTF (.rtf)
-	Outline\nView
 	Outlined diamond
 	Outside Borders
 	Oval ends
@@ -582,11 +555,9 @@ dash style	Dash
 	Pulse
 	Push
 	Quarterly
-	Quick\nStyles
 	Radar
 	Random Bars
 	Reading the file: {seconds} s
-	Reading\nView
 	Red Pen
 	Reject All ({n})
 	Relaxed inset
@@ -600,7 +571,6 @@ dash style	Dash
 	Return
 	Return to the audience window to resume the connection.
 	Reuse Slides (Keep Source Formatting)…
-	Reuse Slides needs the desktop app
 	Reveal
 	Revisions
 	Riblet
@@ -611,7 +581,6 @@ dash style	Dash
 	Rise Up
 	Rotate all text 270°
 	Rotate all text 90°
-	Rotation (°):
 	Rotation {rot}°, brightness {brightness}, contrast {contrast}
 	Round Dot
 	Rounded
@@ -622,14 +591,8 @@ dash style	Dash
 	Saturation {pct}
 	Saturation {pct}%
 	Save to the page
-	Saved {name}
-	Saving a copy needs a file picker, which this window doesn't have.
 	Scale Height
-	Scale height
-	Scale height (%):
 	Scale Width
-	Scale width
-	Scale width (%):
 	Scale X
 	Scale Y
 	Scatter
@@ -642,7 +605,6 @@ dash style	Dash
 	Selection Pane…
 	Sentence case.
 	Set Transparent Color: click the colour in the picture (Esc cancels)
-	Set Up Show…
 	Set Up Slide Show…
 	Show Slide
 	Shred
@@ -676,7 +638,6 @@ dash style	Dash
 	Slide {slide} changed
 	Slide {slide} deleted
 	Slide {slide} of {count}
-	Slide\nSorter
 	Slides Per\nPage: {n}
 	Slides: choose a range from 1 to {n}
 	Slide…
@@ -695,14 +656,9 @@ dash style	Dash
 	Solid fill
 	Solid line
 	Sound
-	Sound:
 	Source on GitHub
 	Spacing after
-	Spacing after must be a number
 	Spacing before
-	Spacing before must be a number
-	Spacing must be from 0 to 22 inches
-	Special indent must be a number of inches
 	Specify the company
 	Specify the subject
 	Spin
@@ -721,7 +677,6 @@ dash style	Dash
 	Start from Beginning
 	Start On Click
 	Start With Previous
-	Start:
 	Stealth end
 	Still opening {name}
 	Stock
@@ -743,11 +698,9 @@ dash style	Dash
 	Teardrop
 	Teeter
 	Text boxes have no picture options
-	Text is longer than 400 characters
 	Text Options
 	Text Pane
 	That file is empty
-	That picture is larger than 32 MB
 	The audience window has closed.
 	The audience window is not responding.
 	The current slide as a compressed picture
@@ -757,13 +710,11 @@ dash style	Dash
 	The presentation has no sections. Add one with Home › Section.
 	The slide titles and bullet text as plain text
 	The slide titles and bullet text for word processors
-	The web build inserts album pictures from data passed to insert.photoAlbum
 	There are no unsaved changes.
 	There are no unsaved presentations to recover
 	Thesaurus
 	Thick Thin
 	Thin Thick
-	This Document
 	This presentation has never been saved.
 	This presentation has unsaved changes. Revert goes back to the saved file.
 	This slide has no animations
@@ -783,13 +734,11 @@ dash style	Dash
 	Trapezoid
 	Turns
 	Two pt
-	Type the text for the new text box
 	Uncover
 	updates are handled by the browser: reload the page
 	Upward diagonal
 	URL…
 	Use Destination Theme
-	Vertical (in):
 	Vertical Figure 8
 	Vertical In
 	Very Loose
@@ -801,10 +750,8 @@ dash style	Dash
 	Warm matte
 	Waterfall
 	Web (150 ppi): good for web pages and projectors
-	Web Page or File
 	Wedge
 	Wheel
-	White on
 	White Outline
 	Whole presentation
 	Whoosh
@@ -832,7 +779,6 @@ dash style	Dash
 	{kind} (click to change)
 	{label} color
 	{language} (not checked)
-	{name}  (dictionary)
 @plural	{name} ({n} slide)|{name} ({n} slides)
 	{name} Slide Master
 @plural	{n} Column|{n} Columns
@@ -840,7 +786,6 @@ dash style	Dash
 @plural	{n} presentation|{n} presentations
 	{n} pt glow
 @plural	{n} Slide|{n} Slides
-	{path} — this file can't be found
 	{radius} pt glow
 	{radius} pt soft edges
 	{title} — Edited
@@ -851,5 +796,3 @@ dash style	Dash
 	▶ Play All
 	▶ Play From
 	◀ Previous
-	◉ on
-	✏ on
