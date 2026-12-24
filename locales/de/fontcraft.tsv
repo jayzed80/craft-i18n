@@ -1014,7 +1014,7 @@
 
 # Added 2026-12-24: rows FontCraft shows that other FontCraft catalogs have and this one lacked.
 # AI-translated (Claude Code, Opus 5.6) from the plain meaning of the English, with this locale's own catalogs
-# as the term list; not reviewed by a native speaker. All but the @id rows are listed as Drafts in drafts/de/fontcraft.tsv.
+# as the term list; not reviewed by a native speaker. All are @id rows, which a Draft list cannot name.
 @id	fontsPanel.sansSerif	Serifenlos
 @id	fontsPanel.serif	Mit Serifen
 @id	fontsPanel.display	Display-Schrift
