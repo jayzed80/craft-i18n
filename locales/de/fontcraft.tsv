@@ -1048,7 +1048,6 @@
 @id	fontDetails.source	Quelle
 @id	fontDetails.stylesFact	Stile
 @id	fontDetails.scripts	Schriftsysteme
-	Move to Trash…	In den Papierkorb verschieben…
 @id	fontsPanel.panel	Schriften
 @id	fontsBrowse.tabs	Schriften
 @id	fontsBrowse.filters	Filter

@@ -880,7 +880,6 @@
 	About FontCraft	À propos de FontCraft
 	Bigger	Plus grand
 	Browse Free Fonts	Parcourir les polices gratuites
-	Centre	Centré
 	Clean Font Caches…	Nettoyer les caches de polices…
 	Clear Comparison	Effacer la comparaison
 	Clear Search	Effacer la recherche
@@ -888,16 +887,11 @@
 	Close Details	Fermer les détails
 	Copy Family Name	Copier le nom de la famille
 	Currency	Symboles monétaires
-	Devanagari	Dévanagari
 	Edit Rules…	Modifier les règles…
-	Expanded	Étendue
 	Export Collection…	Exporter la collection…
-	Extra Condensed	Extra-étroite
-	Extra Expanded	Extra-étendue
 	Forget Missing Fonts	Oublier les polices manquantes
 	Import Fonts…	Importer des polices…
 	Letterlike Symbols	Symboles de type lettre
-	Mac suitcase	Valise Mac
 	Math Symbols	Symboles mathématiques
 	Move Earlier in Comparison	Avancer dans la comparaison
 	Move Later in Comparison	Reculer dans la comparaison
@@ -914,9 +908,6 @@
 	Resolve Duplicates…	Résoudre les doublons…
 	Retry Failed Fonts	Réessayer les polices en échec
 	Save Glyphs as PDF…	Enregistrer les glyphes en PDF…
-	Script	Système d’écriture
-	Semi Condensed	Semi-étroite
-	Semi Expanded	Semi-étendue
 	Show Comparison	Afficher la comparaison
 	Show Details	Afficher les détails
 	Show Filters	Afficher les filtres
@@ -926,8 +917,6 @@
 	Superscripts and Subscripts	Exposants et indices
 	Toggle Active	Activer/désactiver
 	Toggle Favourite	Ajouter aux favoris ou en retirer
-	Ultra Condensed	Ultra-étroite
-	Ultra Expanded	Ultra-étendue
 	Widen Details	Élargir les détails
 @id	fontLibrary.tagScript	Scripte
 @id	fontsPanel.sansSerif	Sans empattement
