@@ -991,8 +991,8 @@
 	Solo: {layer} (mask ignored)	Jen vrstva: {layer} (maska ignorována)
 	Texture set '{name}' is not active for painting. Select it in the Texture Sets list.	Sada textur „{name}“ není aktivní pro malování. Vyberte ji v seznamu Sady textur.
 	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	Poslední úprava šablony „{name}“ není uložena: {error}. Přepnutím jinam se zahodí.
-	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	Toto jsou materiálové kanály štětce, stejné, jaké zapisuje Malování a zobrazuje karta Materiál. Kanál, který vybraná vrstva nemá, se přeskočí.
+	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	Toto jsou materiálové kanály štětce, stejné, jaké zapisuje Malba a zobrazuje karta Materiál. Kanál, který vybraná vrstva nemá, se přeskočí.
 	Top view	Pohled shora
 	Write 1 minus the value in this channel	Do tohoto kanálu zapsat 1 minus hodnotu
 	Zoom: press and drag up to zoom in, down to zoom out	Lupa: stisknutím a tažením nahoru přiblížíte, dolů oddálíte
-	{file}: replace the selected layer's mask (or drag it onto a layer in the stack)	{file}: nahradit masku vybrané vrstvy (nebo ho přetáhněte na vrstvu v seznamu)
+	{file}: replace the selected layer's mask (or drag it onto a layer in the stack)	{file}: nahradit masku vybrané vrstvy (nebo přetáhnout na vrstvu v zásobníku vrstev)
