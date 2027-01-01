@@ -1234,6 +1234,7 @@ menu	View	表示
 	{kind} (constraint {id})	{kind} (拘束 {id})
 	{kind} constraint {name} = {expression}  (double-click to edit)	{kind} 拘束 {name} = {expression}  (ダブルクリックで編集)
 	{name}: {distance} < {angle}°	{name}: {distance} < {angle}°
+@plural	{n} contributor|{n} contributors	貢献者 {n} 人
 	ƒx  New User Parameter	ƒx  新規ユーザーパラメータ
 	ΔLOC	ΔLOC
 	−LOC	−LOC
